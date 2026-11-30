@@ -1,7 +1,14 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import ProductDetailClient from './ProductDetailClient';
+import JsonLd from '@/components/JsonLd';
 import { getProducts, getProductBySlug } from '@/lib/products';
+import { getCategoryBySlug } from '@/lib/categories';
+import {
+  buildProductBreadcrumbSchema,
+  buildProductSchema,
+  resolveSiteUrl,
+} from '@/lib/structured-data';
 
 interface ProductPageProps {
   params: Promise<{
@@ -102,90 +109,15 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
     notFound();
   }
 
-  const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') ?? 'https://www.ktrcycleworld.com';
-  const currentPrice = product.discounted_price || product.original_price || 0;
-  
-  const rawProductImage =
-    (Array.isArray(product.images) && product.images[0]) ||
-    (product as any).images_list?.[0] ||
-    product.image ||
-    '';
-  const productImageUrl = rawProductImage.startsWith('http')
-    ? rawProductImage
-    : rawProductImage
-    ? `${BASE_URL}${rawProductImage.startsWith('/') ? rawProductImage : `/${rawProductImage}`}`
-    : `${BASE_URL}/assets/generated_images/ktr_cycle_logo.jpg`;
-
-  const inStock = currentPrice > 0 && (product as any).stock !== false && (product as any).stock !== 0;
-  const availability = inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock";
-
-  const productSchema: Record<string, any> = {
-    "@context": "https://schema.org/",
-    "@type": "Product",
-    "name": product.name,
-    "image": [productImageUrl],
-    "description": product.short_description || product.description || product.name,
-    "sku": product.id || product.product_id,
-    "brand": {
-      "@type": "Brand",
-      "name": product.brand || "KTR"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": `${BASE_URL}/product/${product.slug || product.id}`,
-      "priceCurrency": "INR",
-      "price": currentPrice,
-      "priceValidUntil": "2027-12-31",
-      "itemCondition": "https://schema.org/NewCondition",
-      "availability": availability,
-      "seller": {
-        "@type": "Organization",
-        "name": "KTR Cycle World",
-        "url": BASE_URL
-      }
-    }
-  };
-
-  // Only assign mpn if a genuine manufacturer part number exists
-  if ((product as any).mpn) {
-    productSchema.mpn = (product as any).mpn;
-  }
-
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": BASE_URL
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Products",
-        "item": `${BASE_URL}/products`
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": product.name,
-        "item": `${BASE_URL}/product/${product.slug || product.id}`
-      }
-    ]
-  };
+  const baseUrl = resolveSiteUrl();
+  const category = getCategoryBySlug(product.category_id || product.category || '');
+  const productSchema = buildProductSchema(product, baseUrl);
+  const breadcrumbSchema = buildProductBreadcrumbSchema(product, category?.slug, baseUrl);
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      <JsonLd data={productSchema} />
+      <JsonLd data={breadcrumbSchema} />
       <ProductDetailClient product={product} />
     </>
   );

@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
 import ProductCatalogClient from './ProductCatalogClient';
+import JsonLd from '@/components/JsonLd';
+import { getProducts } from '@/lib/products';
+import { buildCollectionSchema, resolveSiteUrl } from '@/lib/structured-data';
 
 export const metadata: Metadata = {
   title: 'Full Bicycles Catalog | Mountain, Road & Kids Cycles Tirunelveli',
@@ -25,5 +28,44 @@ export const metadata: Metadata = {
 };
 
 export default function ProductsPage() {
-  return <ProductCatalogClient />;
+  const baseUrl = resolveSiteUrl();
+  const products = getProducts();
+
+  const collectionSchema = buildCollectionSchema(
+    {
+      name: 'KTR Cycle World Bicycles Catalog',
+      description:
+        'Explore mountain bikes, geared cycles, kids cycles, girls cycles, and electric cycles at KTR Cycle World, Tirunelveli.',
+      url: `${baseUrl}/products`,
+      products,
+    },
+    baseUrl
+  );
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: baseUrl,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Products',
+        item: `${baseUrl}/products`,
+      },
+    ],
+  };
+
+  return (
+    <>
+      <JsonLd data={collectionSchema} />
+      <JsonLd data={breadcrumbSchema} />
+      <ProductCatalogClient />
+    </>
+  );
 }
