@@ -1,8 +1,10 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import ProductCard from '@/components/ProductCard';
+import JsonLd from '@/components/JsonLd';
 import { getCategories, getCategoryBySlug } from '@/lib/categories';
 import { getProductsByCategory } from '@/lib/products';
+import { buildCollectionSchema, resolveSiteUrl } from '@/lib/structured-data';
 
 interface CategoryPageProps {
   params: Promise<{
@@ -87,16 +89,19 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     notFound();
   }
 
-  const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') ?? 'https://www.ktrcycleworld.com';
+  const baseUrl = resolveSiteUrl();
   const categoryProducts = getProductsByCategory(category.category_id);
+  const categoryUrl = `${baseUrl}/category/${category.slug || category.category_id}`;
 
-  const collectionSchema = {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": category.name,
-    "description": category.description || `Browse ${category.name} collection at KTR Cycle World Tirunelveli`,
-    "url": `${BASE_URL}/category/${category.slug || category.category_id}`,
-  };
+  const collectionSchema = buildCollectionSchema(
+    {
+      name: category.name,
+      description: category.description || `Browse ${category.name} collection at KTR Cycle World Tirunelveli`,
+      url: categoryUrl,
+      products: categoryProducts,
+    },
+    baseUrl
+  );
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -106,27 +111,21 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": BASE_URL
+        "item": baseUrl
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": category.name,
-        "item": `${BASE_URL}/category/${category.slug || category.category_id}`
+        "item": categoryUrl
       }
     ]
   };
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      <JsonLd data={collectionSchema} />
+      <JsonLd data={breadcrumbSchema} />
       <div className="py-12 bg-background min-h-screen">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="mb-8">
