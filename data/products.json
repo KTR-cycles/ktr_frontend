@@ -2148,9 +2148,11 @@
   {
     "id": "prod_025",
     "product_id": "prod_025",
-    "slug": "hercules-redeem-24t-dd-ibc",
-    "legacy_slugs": [],
-    "name": "HERCULES REDEEM 24T DD IBC",
+    "slug": "hercules-redeem-26t-dd-ibc-2",
+    "legacy_slugs": [
+      "hercules-redeem-26t-dd-ibc"
+    ],
+    "name": "HERCULES REDEEM 26T DD IBC",
     "brand": "HERCULES",
     "category_id": "cat_002",
     "images": [
@@ -2162,7 +2164,7 @@
     "frame_size": "",
     "cycle_size": "26T",
     "original_price": 8800,
-    "discounted_price": 7800,
+    "discounted_price": 8100,
     "featured": false,
     "age_group": "12-15 Years",
     "short_description": "Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and sleek geometry for daily commutes and fitness rides.",
@@ -2200,38 +2202,38 @@
     ],
     "features": [
       "Ergonomically engineered High-Tensile Carbon Steel Frame for strength, balance, and long service life.",
-      "High-stopping power Dual Mechanical Disc Brakes (Front & Rear) for reliable braking in dry and wet conditions.",
+      "High-stopping power Front & Rear Mechanical Power Brakes for reliable braking in dry and wet conditions.",
       "Heavy-duty double-wall rims paired with high-grip, anti-skid rubber tires.",
       "Anatomically designed PU cushioned saddle with quick-release height adjustment."
     ],
     "seo": {
-      "title": "Hercules Redeem 24T DD IBC | Adult Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 24T DD IBC at ₹7,800. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
-      "canonical": "/product/hercules-redeem-24t-dd-ibc",
+      "title": "Hercules Redeem 26T DD IBC | Adult Cycle | KTR Cycle World",
+      "description": "Buy Hercules Redeem 26T DD IBC at ₹8,200. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
+      "canonical": "/product/hercules-redeem-26t-dd-ibc-2",
       "keywords": [
-        "Hercules Redeem 24T DD IBC",
+        "Hercules Redeem 26T DD IBC",
         "Hercules cycle",
         "Hercules ",
         " Tirunelveli",
         "buy cycle Tirunelveli",
         "KTR Cycle World",
-        " 12-15 Years",
+        " 15+ Years",
         "cycles in Tirunelveli"
       ],
       "robots": "index,follow"
     },
     "og": {
-      "title": "Hercules Redeem 24T DD IBC | Adult Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 24T DD IBC at ₹7,800. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
+      "title": "Hercules Redeem 26T DD IBC | Adult Cycle | KTR Cycle World",
+      "description": "Buy Hercules Redeem 26T DD IBC at ₹8,200. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
       "type": "product",
       "image": "/images/products/prod_007_1_1295bKlnKv1gLnVffE363PZp8yS-r4L7M.jpg",
-      "url": "/product/hercules-redeem-24t-dd-ibc",
+      "url": "/product/hercules-redeem-26t-dd-ibc-2",
       "site_name": "KTR Cycle World"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Hercules Redeem 24T DD IBC | Adult Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 24T DD IBC at ₹7,800. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
+      "title": "Hercules Redeem 26T DD IBC | Adult Cycle | KTR Cycle World",
+      "description": "Buy Hercules Redeem 26T DD IBC at ₹8,200. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
       "image": "/images/products/prod_007_1_1295bKlnKv1gLnVffE363PZp8yS-r4L7M.jpg"
     }
   },
@@ -2432,7 +2434,7 @@
     "frame_size": "",
     "cycle_size": "24T",
     "original_price": 8200,
-    "discounted_price": 7500,
+    "discounted_price": 7800,
     "featured": false,
     "age_group": "12-15 Years",
     "short_description": "Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and sleek geometry for daily commutes and fitness rides.",
@@ -2611,8 +2613,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "14T",
-    "original_price": 4300,
-    "discounted_price": 3800,
+    "original_price": 4700,
+    "discounted_price": 4100,
     "featured": false,
     "age_group": "2-5 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (2-5 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -2701,8 +2703,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "14T",
-    "original_price": 4400,
-    "discounted_price": 3900,
+    "original_price": 4600,
+    "discounted_price": 4200,
     "featured": false,
     "age_group": "2-5 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (2-5 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -2790,7 +2792,7 @@
     "frame_size": "",
     "cycle_size": "14T",
     "original_price": 4700,
-    "discounted_price": 4199,
+    "discounted_price": 4300,
     "featured": false,
     "age_group": "2-5 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (2-5 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -3056,8 +3058,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "14T",
-    "original_price": 3500,
-    "discounted_price": 3200,
+    "original_price": 3600,
+    "discounted_price": 3300,
     "featured": false,
     "age_group": "2-5 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (2-5 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -3147,7 +3149,7 @@
     "frame_size": "",
     "cycle_size": "16T",
     "original_price": 4700,
-    "discounted_price": 4200,
+    "discounted_price": 4500,
     "featured": false,
     "age_group": "5-8 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (5-8 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -3412,8 +3414,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "16T",
-    "original_price": 3600,
-    "discounted_price": 3300,
+    "original_price": 3900,
+    "discounted_price": 3500,
     "featured": false,
     "age_group": "5-8 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (5-8 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -3501,7 +3503,7 @@
     "frame_size": "",
     "cycle_size": "16T",
     "original_price": 4800,
-    "discounted_price": 4300,
+    "discounted_price": 4500,
     "featured": false,
     "age_group": "5-8 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -3680,7 +3682,7 @@
     "frame_size": "",
     "cycle_size": "16T",
     "original_price": 5200,
-    "discounted_price": 4200,
+    "discounted_price": 4800,
     "featured": false,
     "age_group": "5-8 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -4039,8 +4041,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "20T",
-    "original_price": 4200,
-    "discounted_price": 3800,
+    "original_price": 4500,
+    "discounted_price": 4200,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -4222,7 +4224,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 8950,
-    "discounted_price": 8100,
+    "discounted_price": 8500,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -4322,7 +4324,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 8900,
-    "discounted_price": 8200,
+    "discounted_price": 8600,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -4419,7 +4421,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 7900,
-    "discounted_price": 7300,
+    "discounted_price": 7500,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -4874,7 +4876,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 4600,
-    "discounted_price": 3900,
+    "discounted_price": 4200,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -5405,8 +5407,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "20T",
-    "original_price": 4200,
-    "discounted_price": 3800,
+    "original_price": 4400,
+    "discounted_price": 4300,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -5497,7 +5499,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 7900,
-    "discounted_price": 6400,
+    "discounted_price": 670,
     "featured": true,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -5586,7 +5588,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 5450,
-    "discounted_price": 4800,
+    "discounted_price": 5100,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -5938,8 +5940,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "20T",
-    "original_price": 7200,
-    "discounted_price": 6800,
+    "original_price": 7900,
+    "discounted_price": 7000,
     "featured": false,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -6135,7 +6137,7 @@
     "frame_size": "",
     "cycle_size": "26T",
     "original_price": 31000,
-    "discounted_price": 28000,
+    "discounted_price": 29500,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Beeride Luminious 26T FSDD is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -6561,9 +6563,9 @@
     ],
     "color": "",
     "frame_size": "",
-    "cycle_size": "26T",
+    "cycle_size": "28T",
     "original_price": 24000,
-    "discounted_price": 23000,
+    "discounted_price": 23500,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Hercules Shurveer EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -6656,6 +6658,112 @@
   {
     "id": "prod_074",
     "product_id": "prod_074",
+    "slug": "hercules-yuvolt-sr",
+    "legacy_slugs": [],
+    "name": "Hercules Yuvolt Sr",
+    "brand": "HERCULES",
+    "category_id": "cat_005",
+    "images": [
+      "/images/products/prod_074_1_1dDaRlgKkWM94y1m0tl38P7gIzKsIDC0U.jpg",
+      "/images/products/prod_074_2_10ArVsDJv7keKP6nVSdbQBoUJluZ1JJUN.jpg"
+    ],
+    "color": "",
+    "frame_size": "",
+    "cycle_size": "28T",
+    "original_price": 28000,
+    "discounted_price": 28000,
+    "featured": false,
+    "age_group": "15+ Years",
+    "short_description": "Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
+    "long_description": "Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
+    "description": "Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
+    "specifications": [
+      {
+        "label": "Wheel Size",
+        "value": "Standard Size"
+      },
+      {
+        "label": "Frame Material",
+        "value": "High-Tensile Steel Frame"
+      },
+      {
+        "label": "Brake System",
+        "value": "Front & Rear Mechanical Power Brakes"
+      },
+      {
+        "label": "Gears / Speed",
+        "value": "Single Speed Direct Drive"
+      },
+      {
+        "label": "Front Suspension",
+        "value": "Rigid Aerodynamic Steel Fork"
+      },
+      {
+        "label": "Target Age Group",
+        "value": "15+ Years"
+      },
+      {
+        "label": "Ideal Location",
+        "value": "Urban Roads, Fitness Trails & City Commuting"
+      },
+      {
+        "label": "Motor Type",
+        "value": "36V 250W High-Torque Rear Hub BLDC Motor"
+      },
+      {
+        "label": "Battery Unit",
+        "value": "Removable 36V 8Ah Lithium-Ion LFP Battery Pack"
+      },
+      {
+        "label": "Riding Modes",
+        "value": "Pedal Assist (PAS) & Pure Throttle Mode"
+      },
+      {
+        "label": "Top Speed",
+        "value": "Up to 25 km/h"
+      }
+    ],
+    "features": [
+      "Ergonomically engineered High-Tensile Carbon Steel Frame for strength, balance, and long service life.",
+      "High-stopping power Front & Rear Mechanical Power Brakes for reliable braking in dry and wet conditions.",
+      "Heavy-duty double-wall rims paired with high-grip, anti-skid rubber tires.",
+      "Anatomically designed PU cushioned saddle with quick-release height adjustment.",
+      "Dual riding modes with intelligent pedal assist sensors and LED battery dashboard."
+    ],
+    "seo": {
+      "title": "Hercules Yuvolt Sr | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, de…",
+      "canonical": "/product/hercules-yuvolt-sr",
+      "keywords": [
+        "Hercules Yuvolt Sr",
+        "Hercules cycle",
+        "Hercules ",
+        " Tirunelveli",
+        "buy cycle Tirunelveli",
+        "KTR Cycle World",
+        " 15+ Years",
+        "cycles in Tirunelveli"
+      ],
+      "robots": "index,follow"
+    },
+    "og": {
+      "title": "Hercules Yuvolt Sr | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, de…",
+      "type": "product",
+      "image": "/images/products/prod_074_1_1dDaRlgKkWM94y1m0tl38P7gIzKsIDC0U.jpg",
+      "url": "/product/hercules-yuvolt-sr",
+      "site_name": "KTR Cycle World"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Hercules Yuvolt Sr | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, de…",
+      "image": "/images/products/prod_074_1_1dDaRlgKkWM94y1m0tl38P7gIzKsIDC0U.jpg"
+    }
+  },
+  {
+    "id": "prod_075",
+    "product_id": "prod_075",
     "slug": "hercules-hardstyle-pro-27t-ec",
     "legacy_slugs": [],
     "name": "HERCULES HARDSTYLE PRO 27T EC",
@@ -6668,7 +6776,7 @@
     "frame_size": "",
     "cycle_size": "27.5T",
     "original_price": 28900,
-    "discounted_price": 28000,
+    "discounted_price": 28500,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Hercules Hardstyle PRO 27T EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -6758,8 +6866,8 @@
     }
   },
   {
-    "id": "prod_075",
-    "product_id": "prod_075",
+    "id": "prod_076",
+    "product_id": "prod_076",
     "slug": "hercules-brute-27t-fsdd-ec",
     "legacy_slugs": [],
     "name": "HERCULES BRUTE 27T FSDD  EC",
@@ -6862,8 +6970,8 @@
     }
   },
   {
-    "id": "prod_076",
-    "product_id": "prod_076",
+    "id": "prod_077",
+    "product_id": "prod_077",
     "slug": "stryder-26t-elevate-ec",
     "legacy_slugs": [],
     "name": "STRYDER 26T Elevate EC",
@@ -6879,7 +6987,7 @@
     "frame_size": "",
     "cycle_size": "26T",
     "original_price": 38000,
-    "discounted_price": 33000,
+    "discounted_price": 34000,
     "featured": true,
     "age_group": "15+ Years",
     "short_description": "Introducing the Stryder Elevate IC 26 — a premium electric cycle built for adults who demand performance, comfort, and smart technology in one powerful package. Whether you're commuting to work, exploring city streets, or cruising on weekends, the Elevate IC is engineered to elevate every ride.",
@@ -6969,8 +7077,8 @@
     }
   },
   {
-    "id": "prod_077",
-    "product_id": "prod_077",
+    "id": "prod_078",
+    "product_id": "prod_078",
     "slug": "bsa-viona-26t-ec",
     "legacy_slugs": [],
     "name": "BSA VIONA 26T EC",
@@ -7075,8 +7183,8 @@
     }
   },
   {
-    "id": "prod_078",
-    "product_id": "prod_078",
+    "id": "prod_079",
+    "product_id": "prod_079",
     "slug": "maeve-26t-ec",
     "legacy_slugs": [],
     "name": "MAEVE 26T EC",
@@ -7088,7 +7196,7 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "26T",
-    "original_price": 31900,
+    "original_price": 31000,
     "discounted_price": 30500,
     "featured": false,
     "age_group": "15+ Years",
@@ -7179,8 +7287,8 @@
     }
   },
   {
-    "id": "prod_079",
-    "product_id": "prod_079",
+    "id": "prod_080",
+    "product_id": "prod_080",
     "slug": "hercules-hardstyle-275t-ec-non-sus-dd",
     "legacy_slugs": [],
     "name": "HERCULES HARDSTYLE 27.5T EC Non SUS DD",
@@ -7193,7 +7301,7 @@
     "frame_size": "",
     "cycle_size": "27.5T",
     "original_price": 24000,
-    "discounted_price": 23000,
+    "discounted_price": 23500,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Hercules Hardstyle 27.5t EC Non Sus DD is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -7284,8 +7392,8 @@
     }
   },
   {
-    "id": "prod_080",
-    "product_id": "prod_080",
+    "id": "prod_081",
+    "product_id": "prod_081",
     "slug": "cradiac-atlus-275t-ec-78ah",
     "legacy_slugs": [],
     "name": "CRADIAC  ATLUS  27.5T EC 7.8AH",
@@ -7390,8 +7498,8 @@
     }
   },
   {
-    "id": "prod_081",
-    "product_id": "prod_081",
+    "id": "prod_082",
+    "product_id": "prod_082",
     "slug": "raleigh-navarro-one-29t-ms",
     "legacy_slugs": [],
     "name": "RALEIGH NAVARRO ONE 29T M/S",
@@ -7484,8 +7592,8 @@
     }
   },
   {
-    "id": "prod_082",
-    "product_id": "prod_082",
+    "id": "prod_083",
+    "product_id": "prod_083",
     "slug": "avon-yama-26t-fat-21-gear",
     "legacy_slugs": [],
     "name": "AVON YAMA 26T FAT 21 Gear",
@@ -7579,8 +7687,8 @@
     }
   },
   {
-    "id": "prod_083",
-    "product_id": "prod_083",
+    "id": "prod_084",
+    "product_id": "prod_084",
     "slug": "cultsport-monstro-26t-fat-bike-21-gear",
     "legacy_slugs": [],
     "name": "CULTSPORT Monstro 26T Fat Bike 21 Gear",
@@ -7595,7 +7703,7 @@
     "frame_size": "",
     "cycle_size": "26T",
     "original_price": 19800,
-    "discounted_price": 16500,
+    "discounted_price": 18000,
     "featured": true,
     "age_group": "15+ Years",
     "short_description": "CULT Monstro Fat Bike – 21 Speed Shimano Gear26T FAT is a rugged fat-tire bicycle featuring extra-wide 4.0\" all-terrain tires, heavy-duty suspension, and 21-speed gears for ultimate traction and off-road dominance.",
@@ -7674,8 +7782,8 @@
     }
   },
   {
-    "id": "prod_084",
-    "product_id": "prod_084",
+    "id": "prod_085",
+    "product_id": "prod_085",
     "slug": "suncross-hurricane-fsdd-26t-ibc-fat",
     "legacy_slugs": [],
     "name": "SUNCROSS HURRICANE FSDD 26T IBC FAT",
@@ -7688,7 +7796,7 @@
     "frame_size": "",
     "cycle_size": "26T",
     "original_price": 15500,
-    "discounted_price": 14500,
+    "discounted_price": 14900,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Durable and stylish adult cycle engineered with Lightweight Aircraft-Grade Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and sleek geometry for daily commutes and fitness rides.",
@@ -7766,8 +7874,8 @@
     }
   },
   {
-    "id": "prod_085",
-    "product_id": "prod_085",
+    "id": "prod_086",
+    "product_id": "prod_086",
     "slug": "avanti-black-thunder-1-275t-alloy",
     "legacy_slugs": [],
     "name": "AVANTI BLACK THUNDER 1 27.5T ALLOY",
@@ -7855,8 +7963,8 @@
     }
   },
   {
-    "id": "prod_086",
-    "product_id": "prod_086",
+    "id": "prod_087",
+    "product_id": "prod_087",
     "slug": "toronto-fraser-fsdd-29-21-speed",
     "legacy_slugs": [],
     "name": "TORONTO FRASER FSDD 29\" 21 Speed",
@@ -7944,8 +8052,8 @@
     }
   },
   {
-    "id": "prod_087",
-    "product_id": "prod_087",
+    "id": "prod_088",
+    "product_id": "prod_088",
     "slug": "hercules-redeem-26t-fsdd-21-gear",
     "legacy_slugs": [],
     "name": "HERCULES REDEEM 26T FSDD 21 Gear",
@@ -8033,8 +8141,8 @@
     }
   },
   {
-    "id": "prod_088",
-    "product_id": "prod_088",
+    "id": "prod_089",
+    "product_id": "prod_089",
     "slug": "hercules-redeem-27t-dd-21s",
     "legacy_slugs": [],
     "name": "HERCULES REDEEM 27T DD 21S",
@@ -8122,8 +8230,8 @@
     }
   },
   {
-    "id": "prod_089",
-    "product_id": "prod_089",
+    "id": "prod_090",
+    "product_id": "prod_090",
     "slug": "suncross-talus-26t-fsdd-21s-ibc",
     "legacy_slugs": [],
     "name": "SUNCROSS TALUS 26T FSDD 21S IBC",
@@ -8211,8 +8319,8 @@
     }
   },
   {
-    "id": "prod_090",
-    "product_id": "prod_090",
+    "id": "prod_091",
+    "product_id": "prod_091",
     "slug": "hercules-redeem-26t-fsdd-21s",
     "legacy_slugs": [],
     "name": "HERCULES REDEEM 26T FSDD 21S",
@@ -8300,8 +8408,8 @@
     }
   },
   {
-    "id": "prod_091",
-    "product_id": "prod_091",
+    "id": "prod_092",
+    "product_id": "prod_092",
     "slug": "lucifire-dunamisd-d33-fsdd-21s-alloy",
     "legacy_slugs": [],
     "name": "LUCIFIRE DUNAMISD D33 FSDD 21S ALLOY",
@@ -8394,8 +8502,8 @@
     }
   },
   {
-    "id": "prod_092",
-    "product_id": "prod_092",
+    "id": "prod_093",
+    "product_id": "prod_093",
     "slug": "suncross-toscano-21-speed-alloy",
     "legacy_slugs": [],
     "name": "SUNCROSS TOSCANO (21 SPEED) ALLOY",
@@ -8482,8 +8590,8 @@
     }
   },
   {
-    "id": "prod_093",
-    "product_id": "prod_093",
+    "id": "prod_094",
+    "product_id": "prod_094",
     "slug": "raleigh-avalanche-275t",
     "legacy_slugs": [],
     "name": "RALEIGH AVALANCHE 27.5T",
@@ -8570,8 +8678,8 @@
     }
   },
   {
-    "id": "prod_094",
-    "product_id": "prod_094",
+    "id": "prod_095",
+    "product_id": "prod_095",
     "slug": "roadeo-ravager-275t",
     "legacy_slugs": [],
     "name": "Roadeo Ravager 27.5T",
@@ -8658,8 +8766,8 @@
     }
   },
   {
-    "id": "prod_095",
-    "product_id": "prod_095",
+    "id": "prod_096",
+    "product_id": "prod_096",
     "slug": "raleigh-exalt-29t-ss",
     "legacy_slugs": [],
     "name": "RALEIGH EXALT 29T SS",
@@ -8747,8 +8855,8 @@
     }
   },
   {
-    "id": "prod_096",
-    "product_id": "prod_096",
+    "id": "prod_097",
+    "product_id": "prod_097",
     "slug": "raleigh-navarro-one-29t-ddisc",
     "legacy_slugs": [],
     "name": "RALEIGH NAVARRO ONE 29T (D/Disc)",
@@ -8840,8 +8948,8 @@
     }
   },
   {
-    "id": "prod_097",
-    "product_id": "prod_097",
+    "id": "prod_098",
+    "product_id": "prod_098",
     "slug": "raleigh-captus-29t-fsdd-ss",
     "legacy_slugs": [],
     "name": "RALEIGH CAPTUS 29T FSDD SS",
@@ -8929,8 +9037,8 @@
     }
   },
   {
-    "id": "prod_098",
-    "product_id": "prod_098",
+    "id": "prod_099",
+    "product_id": "prod_099",
     "slug": "lucifire-p-pro-12-29t",
     "legacy_slugs": [],
     "name": "LUCIFIRE P Pro 12 29T",
@@ -9018,8 +9126,8 @@
     }
   },
   {
-    "id": "prod_099",
-    "product_id": "prod_099",
+    "id": "prod_100",
+    "product_id": "prod_100",
     "slug": "lucifire-morpheus-29t",
     "legacy_slugs": [],
     "name": "LUCIFIRE Morpheus 29T",
@@ -9108,8 +9216,8 @@
     }
   },
   {
-    "id": "prod_100",
-    "product_id": "prod_100",
+    "id": "prod_101",
+    "product_id": "prod_101",
     "slug": "hercules-griffin-29t",
     "legacy_slugs": [],
     "name": "HERCULES  Griffin 29T",
