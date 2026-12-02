@@ -26,7 +26,7 @@ export function serializeJsonLd(data: unknown): string {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
-function getNormalizedProductImages(product: Product, baseUrl: string): string[] {
+export function getNormalizedProductImages(product: Product, baseUrl = resolveSiteUrl()): string[] {
   const candidates: string[] = [];
 
   if (Array.isArray(product.images)) {
