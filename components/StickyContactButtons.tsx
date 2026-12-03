@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { MessageCircle, Instagram } from "lucide-react";
 import { buildWhatsappUrl, DEFAULT_WHATSAPP_MESSAGE, instagram_url } from "@/utils/config";
 import { trackWhatsAppLead } from "@/lib/analytics";
@@ -9,11 +8,7 @@ export default function StickyContactButtons() {
   return (
     <div className="fixed bottom-4 right-3 sm:bottom-6 sm:right-4 z-50 flex flex-col items-end gap-2.5 pointer-events-auto">
       {/* WhatsApp */}
-      <motion.div
-        initial={{ scale: 0, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 1.2, duration: 0.3, type: "spring" }}
-      >
+      <div className="animate-in fade-in zoom-in-95 duration-300">
         <button
           className="group flex items-center gap-2 bg-[#25D366] hover:bg-[#20BA5A] text-white rounded-full shadow-xl transition-all duration-200 hover:shadow-green-500/30 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
           onClick={() => {
@@ -32,14 +27,10 @@ export default function StickyContactButtons() {
             WhatsApp
           </span>
         </button>
-      </motion.div>
+      </div>
 
       {/* Instagram */}
-      <motion.div
-        initial={{ scale: 0, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 1.4, duration: 0.3, type: "spring" }}
-      >
+      <div className="animate-in fade-in zoom-in-95 duration-300">
         <button
           className="group flex items-center gap-2 bg-gradient-to-br from-[#f58529] via-[#d62976] to-[#962fbf] hover:brightness-110 text-white rounded-full shadow-xl transition-all duration-200 hover:shadow-pink-500/30 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d62976]"
           onClick={() => window.open(instagram_url, "_blank")}
@@ -53,7 +44,7 @@ export default function StickyContactButtons() {
             Instagram
           </span>
         </button>
-      </motion.div>
+      </div>
     </div>
   );
 }

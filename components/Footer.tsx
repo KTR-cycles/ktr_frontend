@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, Phone, MapPin, ExternalLink } from "lucide-react";
 import { FaInstagram, FaFacebook, FaYoutube } from "react-icons/fa6";
 import { EMAIL_ID, email_url } from "@/utils/config";
@@ -42,15 +43,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <img 
-                src="/assets/generated_images/ktr_cycle_logo.jpg" 
-                alt="KTR Cycle World Logo" 
+              <Image
+                src="/assets/generated_images/ktr_cycle_logo.jpg"
+                alt="KTR Cycle World Logo"
                 width={32}
                 height={32}
+                sizes="32px"
                 className="w-8 h-8 object-contain"
               />
               <span className="text-xl font-heading font-black text-foreground">
-                KTR <span className="text-primary font-black">Cycle World</span>
+                KTR <span className="text-amber-700 dark:text-amber-400 font-black">Cycle World</span>
               </span>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4 text-sm">
@@ -80,42 +82,42 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <Link href="/" data-testid="link-footer-home" onClick={scrollToTop}>
-                  <span className="text-muted-foreground hover:text-primary transition-colors cursor-pointer text-sm">
+                  <span className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors cursor-pointer text-sm">
                     Home
                   </span>
                 </Link>
               </li>
               <li>
                 <Link href="/products" data-testid="link-footer-products" onClick={scrollToTop}>
-                  <span className="text-muted-foreground hover:text-primary transition-colors cursor-pointer text-sm">
+                  <span className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors cursor-pointer text-sm">
                     Products
                   </span>
                 </Link>
               </li>
               <li>
                 <Link href="/about" data-testid="link-footer-about" onClick={scrollToTop}>
-                  <span className="text-muted-foreground hover:text-primary transition-colors cursor-pointer text-sm">
+                  <span className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors cursor-pointer text-sm">
                     About Us
                   </span>
                 </Link>
               </li>
               <li>
                 <Link href="/contact" data-testid="link-footer-contact" onClick={scrollToTop}>
-                  <span className="text-muted-foreground hover:text-primary transition-colors cursor-pointer text-sm">
+                  <span className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors cursor-pointer text-sm">
                     Contact
                   </span>
                 </Link>
               </li>
               <li>
                 <Link href="/privacy-policy" data-testid="link-footer-privacy" onClick={scrollToTop}>
-                  <span className="text-muted-foreground hover:text-primary transition-colors cursor-pointer text-sm">
+                  <span className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors cursor-pointer text-sm">
                     Privacy Policy
                   </span>
                 </Link>
               </li>
               <li>
                 <Link href="/terms-of-service" data-testid="link-footer-terms" onClick={scrollToTop}>
-                  <span className="text-muted-foreground hover:text-primary transition-colors cursor-pointer text-sm">
+                  <span className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors cursor-pointer text-sm">
                     Terms of Service
                   </span>
                 </Link>
@@ -132,9 +134,9 @@ export default function Footer() {
                     href={loc.googleMapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-1.5"
+                    className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors flex items-center gap-1.5"
                   >
-                    <MapPin className="w-3.5 h-3.5 text-primary flex-shrink-0" />
+                    <MapPin className="w-3.5 h-3.5 text-amber-700 dark:text-amber-400 flex-shrink-0" />
                     <span>{loc.branchName}</span>
                     <ExternalLink className="w-3 h-3 text-muted-foreground/60" />
                   </a>
@@ -147,14 +149,14 @@ export default function Footer() {
             <h3 className="text-sm font-heading font-bold uppercase tracking-wider text-foreground mb-4">Contact Us</h3>
             <ul className="space-y-3 text-sm">
               <li className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-primary flex-shrink-0" />
-                <a href="tel:+919342727735" className="text-muted-foreground hover:text-primary transition-colors font-medium">
+                <Phone className="w-5 h-5 text-amber-700 dark:text-amber-400 flex-shrink-0" />
+                <a href="tel:+919342727735" className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors font-medium">
                   +91 9342727735
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-primary flex-shrink-0" />
-                <a href={email_url} className="text-muted-foreground hover:text-primary transition-colors">
+                <Mail className="w-5 h-5 text-amber-700 dark:text-amber-400 flex-shrink-0" />
+                <a href={email_url} className="text-muted-foreground hover:text-amber-700 dark:hover:text-amber-400 transition-colors">
                   {EMAIL_ID}
                 </a>
               </li>
@@ -168,11 +170,11 @@ export default function Footer() {
               © {currentYear} KTR Cycle World. All rights reserved. Operating 4 showrooms in Tirunelveli Town, Samathanapuram, Kayathar & Kalakkad.
             </p>
             <div className="flex items-center gap-4 text-xs text-muted-foreground">
-              <Link href="/privacy-policy" className="hover:text-primary transition-colors">
+              <Link href="/privacy-policy" className="hover:text-amber-700 dark:hover:text-amber-400 transition-colors">
                 Privacy Policy
               </Link>
               <span>•</span>
-              <Link href="/terms-of-service" className="hover:text-primary transition-colors">
+              <Link href="/terms-of-service" className="hover:text-amber-700 dark:hover:text-amber-400 transition-colors">
                 Terms of Service
               </Link>
             </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { ChevronLeft, ChevronRight, ZoomIn, ImageOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -13,6 +14,7 @@ export default function ProductImageCarousel({ images, productName }: ProductIma
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [isZoomed, setIsZoomed] = useState(false);
   const [imageErrors, setImageErrors] = useState<{ [key: number]: boolean }>({});
+  const [loadedIndices, setLoadedIndices] = useState<{ [key: number]: boolean }>({});
 
   const validImages = images.filter((img) => img && img.trim());
 
@@ -27,17 +29,21 @@ export default function ProductImageCarousel({ images, productName }: ProductIma
   return (
     <div className="space-y-4">
       <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-white/80 backdrop-blur-md border border-border/50 shadow-lg group">
+        {validImages.length > 0 && !imageErrors[selectedIndex] && !loadedIndices[selectedIndex] && (
+          <div className="absolute inset-0 shimmer" aria-hidden="true" />
+        )}
         {validImages.length > 0 && !imageErrors[selectedIndex] ? (
-          <img
+          <Image
             key={selectedIndex}
             src={validImages[selectedIndex]}
             alt={`${productName} view ${selectedIndex + 1}`}
-            width={600}
-            height={450}
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
             loading={selectedIndex === 0 ? "eager" : "lazy"}
             decoding="async"
-            className="w-full h-full object-contain p-4 cursor-zoom-in transition-opacity duration-300"
+            className="object-contain p-4 cursor-zoom-in transition-opacity duration-300"
             onClick={() => setIsZoomed(true)}
+            onLoad={() => setLoadedIndices((prev) => ({ ...prev, [selectedIndex]: true }))}
             onError={() => setImageErrors((prev) => ({ ...prev, [selectedIndex]: true }))}
           />
         ) : (
@@ -90,11 +96,12 @@ export default function ProductImageCarousel({ images, productName }: ProductIma
               }`}
               onClick={() => setSelectedIndex(idx)}
             >
-              <img
+              <Image
                 src={img}
                 alt={`Thumbnail ${idx + 1}`}
                 width={80}
                 height={80}
+                sizes="80px"
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover"

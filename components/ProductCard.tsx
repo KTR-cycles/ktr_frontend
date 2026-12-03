@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { ImageOff } from "lucide-react";
 import { useState } from "react";
@@ -35,6 +35,7 @@ export default function ProductCard({
   onViewDetails,
 }: ProductCardProps) {
   const [imageError, setImageError] = useState(false);
+  const [imageLoaded, setImageLoaded] = useState(false);
   const cleanImageUrl = getFirstImageUrl(images || '');
   const targetIdentifier = slug || id;
 
@@ -56,24 +57,22 @@ export default function ProductCard({
         }
       }}
     >
-      <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.3 }}
+      <div
         className="group bg-white/80 backdrop-blur-md rounded-2xl border border-border/50 shadow-md hover:shadow-xl transition-all flex flex-col h-full cursor-pointer hover:scale-[1.01] overflow-hidden"
         data-testid={`product-card-${id}`}
       >
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-white dark:bg-slate-900 flex-shrink-0">
+        {cleanImageUrl && !imageError && !imageLoaded && (
+          <div className="absolute inset-0 shimmer" aria-hidden="true" />
+        )}
         {cleanImageUrl && !imageError ? (
-          <img
+          <Image
             src={cleanImageUrl}
             alt={name}
-            width={400}
-            height={300}
-            loading="lazy"
-            decoding="async"
-            className="w-full h-full object-contain p-2.5 sm:p-3 transition-transform duration-500 group-hover:scale-105"
+            fill
+            sizes="(max-width: 1024px) 50vw, 33vw"
+            className="object-contain p-2.5 sm:p-3 transition-transform duration-500 group-hover:scale-105"
+            onLoad={() => setImageLoaded(true)}
             onError={() => setImageError(true)}
           />
         ) : (
@@ -96,11 +95,11 @@ export default function ProductCard({
       <div className="flex-1 flex flex-col justify-between p-2.5 sm:p-4">
         <div>
           {brand && (
-            <p className="text-[10px] sm:text-[11px] uppercase tracking-wider text-amber-600 dark:text-amber-400 font-black mb-0.5">
+            <p className="text-[10px] sm:text-[11px] uppercase tracking-wider text-amber-700 dark:text-amber-400 font-black mb-0.5">
               {brand}
             </p>
           )}
-          <h3 className="text-xs sm:text-sm md:text-base font-heading font-bold text-foreground line-clamp-2 leading-tight group-hover:text-amber-600 transition-colors" data-testid={`text-product-name-${id}`}>
+          <h3 className="text-xs sm:text-sm md:text-base font-heading font-bold text-foreground line-clamp-2 leading-tight group-hover:text-amber-700 transition-colors" data-testid={`text-product-name-${id}`}>
             {name}
           </h3>
         </div>
@@ -110,13 +109,13 @@ export default function ProductCard({
           {hasDiscount && (
             <div className="flex items-center justify-between text-[10px] sm:text-xs flex-wrap gap-1">
               <div className="flex items-center gap-1">
-                <span className="font-bold text-slate-400 uppercase tracking-wider">MRP:</span>
-                <span className="text-slate-400 font-medium line-through" data-testid={`text-original-price-${id}`}>
+                <span className="font-bold text-slate-500 uppercase tracking-wider">MRP:</span>
+                <span className="text-slate-500 font-medium line-through" data-testid={`text-original-price-${id}`}>
                   ₹{Number(originalPrice || 0).toLocaleString()}
                 </span>
               </div>
               {savingsAmount > 0 && (
-                <span className="font-extrabold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded-full border border-emerald-500/20 whitespace-nowrap">
+                <span className="font-extrabold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded-full border border-emerald-500/20 whitespace-nowrap">
                   Save ₹{savingsAmount.toLocaleString()}
                 </span>
               )}
@@ -124,7 +123,7 @@ export default function ProductCard({
           )}
 
           <div className="flex items-baseline justify-between flex-wrap gap-x-1">
-            <span className="text-[10px] sm:text-xs font-black text-amber-600 dark:text-amber-400 uppercase tracking-wider">
+            <span className="text-[10px] sm:text-xs font-black text-amber-700 dark:text-amber-400 uppercase tracking-wider">
               Offer Price:
             </span>
             <span className="text-sm sm:text-lg md:text-xl font-heading font-black text-slate-900 dark:text-white" data-testid={`text-discounted-price-${id}`}>
@@ -133,7 +132,7 @@ export default function ProductCard({
           </div>
         </div>
       </div>
-    </motion.div>
+    </div>
   </Link>
   );
 }

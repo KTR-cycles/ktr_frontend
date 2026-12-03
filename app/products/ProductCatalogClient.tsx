@@ -285,7 +285,25 @@ function ProductCatalogContent() {
 
 export default function ProductCatalogClient() {
   return (
-    <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Loading catalog...</div>}>
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-background py-8">
+          <div className="max-w-7xl mx-auto px-4 md:px-6">
+            <div className="h-10 w-64 rounded-xl shimmer mb-4" />
+            <div className="h-5 w-96 max-w-full rounded-lg shimmer mb-8" />
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+              {Array.from({ length: 6 }).map((_, i) => (
+                <div key={i} className="rounded-2xl border border-border/50 p-3 space-y-3 bg-card">
+                  <div className="aspect-[4/3] w-full rounded-xl shimmer" />
+                  <div className="h-4 w-3/4 rounded shimmer" />
+                  <div className="h-5 w-1/2 rounded shimmer" />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      }
+    >
       <ProductCatalogContent />
     </Suspense>
   );

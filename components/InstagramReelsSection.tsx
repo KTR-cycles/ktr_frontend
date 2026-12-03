@@ -1,8 +1,8 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import Image from "next/image";
 import Script from "next/script";
-import { motion } from "framer-motion";
 import { INSTAGRAM_REELS } from "@/data/instagramReels";
 import { useNetworkSpeed } from "@/hooks/useNetworkSpeed";
 import { instagram_url } from "@/utils/config";
@@ -25,18 +25,40 @@ import { Badge } from "@/components/ui/badge";
 export default function InstagramReelsSection() {
   const {
     currentQuality,
-    networkBadgeLabel,
   } = useNetworkSpeed();
+
+  const sectionRef = useRef<HTMLElement>(null);
+  const [sectionInView, setSectionInView] = useState(false);
 
   // Track sequential one-by-one load count when network is stable
   const [loadedCount, setLoadedCount] = useState<number>(0);
-  // Manual trigger for individual cards on slow networks
-  const [manualLoaded, setManualLoaded] = useState<Record<string, boolean>>({});
 
   const isStableNetwork = currentQuality === "high";
 
-  // Sequential 1-by-1 loading queue effect when network is stable
+  // Defer Instagram SDK & embed frames until user scrolls near this section
   useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setSectionInView(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setSectionInView(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "250px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  // Sequential 1-by-1 loading queue effect once section is near viewport and network is stable
+  useEffect(() => {
+    if (!sectionInView) return;
     if (isStableNetwork) {
       if (loadedCount < INSTAGRAM_REELS.length) {
         const timer = setTimeout(() => {
@@ -52,23 +74,21 @@ export default function InstagramReelsSection() {
       // Reset sequential queue if network drops to unstable/slow mode
       setLoadedCount(0);
     }
-  }, [isStableNetwork, loadedCount]);
-
-  const toggleManualLoad = (id: string) => {
-    setManualLoaded((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
+  }, [sectionInView, isStableNetwork, loadedCount]);
 
   return (
-    <section className="py-16 sm:py-20 md:py-28 relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white">
-      <Script
-        src="https://www.instagram.com/embed.js"
-        strategy="lazyOnload"
-        onLoad={() => {
-          if (typeof window !== "undefined" && (window as any).instgrm) {
-            (window as any).instgrm.Embeds.process();
-          }
-        }}
-      />
+    <section ref={sectionRef} className="py-16 sm:py-20 md:py-28 relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white">
+      {sectionInView && (
+        <Script
+          src="https://www.instagram.com/embed.js"
+          strategy="afterInteractive"
+          onLoad={() => {
+            if (typeof window !== "undefined" && (window as any).instgrm) {
+              (window as any).instgrm.Embeds.process();
+            }
+          }}
+        />
+      )}
 
       {/* Background ambient lighting */}
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-gradient-to-br from-purple-600/15 via-pink-500/15 to-amber-500/15 rounded-full blur-3xl pointer-events-none" />
@@ -77,13 +97,7 @@ export default function InstagramReelsSection() {
       <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         
         {/* Header Title & Subtitle */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-10 sm:mb-14"
-        >
+        <div className="text-center mb-10 sm:mb-14">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-pink-500/20 via-purple-500/20 to-amber-500/20 border border-pink-500/30 text-xs font-bold text-pink-300 mb-4 backdrop-blur-md">
             <Instagram className="w-4 h-4 text-pink-400" />
             <span>@ktr_cycleworld_tirunelveli</span>
@@ -96,16 +110,10 @@ export default function InstagramReelsSection() {
           <p className="text-sm sm:text-base md:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
             Real test rides, new stock walkthroughs, and customer stories directly from our Tirunelveli showrooms.
           </p>
-        </motion.div>
+        </div>
 
         {/* Dynamic Network Stability & Sequential Loading Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="max-w-xl mx-auto mb-10 p-3.5 sm:p-4 rounded-full bg-white/5 border border-white/10 backdrop-blur-xl shadow-xl flex items-center justify-center gap-3"
-        >
+        <div className="max-w-xl mx-auto mb-10 p-3.5 sm:p-4 rounded-full bg-white/5 border border-white/10 backdrop-blur-xl shadow-xl flex items-center justify-center gap-3">
           <div className={`p-2 rounded-full ${
             isStableNetwork
               ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/30"
@@ -140,20 +148,16 @@ export default function InstagramReelsSection() {
                 : "Data Saver Active"}
             </Badge>
           </div>
-        </motion.div>
+        </div>
 
         {/* Reels Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {INSTAGRAM_REELS.map((reel, index) => {
-            const isFrameActive = (isStableNetwork && index < loadedCount) || manualLoaded[reel.id];
+            const isFrameActive = sectionInView && isStableNetwork && index < loadedCount;
 
             return (
-              <motion.div
+              <div
                 key={reel.id}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.08 }}
                 className="group relative flex flex-col bg-slate-900/90 rounded-2xl border border-white/10 shadow-xl overflow-hidden hover:border-pink-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-pink-500/15"
               >
                 {/* Top Header */}
@@ -196,13 +200,13 @@ export default function InstagramReelsSection() {
                     >
                       {/* Poster Image */}
                       {reel.thumbnailPlaceholder && (
-                        <img
+                        <Image
                           src={reel.thumbnailPlaceholder}
-                          alt={reel.title}
+                          alt=""
                           width={360}
                           height={640}
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                           loading="lazy"
-                          decoding="async"
                           className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover/poster:scale-110 opacity-40"
                         />
                       )}
@@ -231,13 +235,9 @@ export default function InstagramReelsSection() {
 
                       {/* Play Action Overlay */}
                       <div className="relative z-10 flex flex-col items-center">
-                        <motion.div
-                          whileHover={{ scale: 1.15 }}
-                          whileTap={{ scale: 0.95 }}
-                          className="w-16 h-16 sm:w-18 sm:h-18 rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 flex items-center justify-center text-slate-950 shadow-2xl shadow-rose-500/30 group-hover/poster:shadow-amber-500/50 transition-all duration-300"
-                        >
+                        <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 flex items-center justify-center text-slate-950 shadow-2xl shadow-rose-500/30 group-hover/poster:shadow-amber-500/50 hover:scale-110 active:scale-95 transition-all duration-300">
                           <Play className="w-8 h-8 fill-slate-950 ml-1" />
-                        </motion.div>
+                        </div>
                         <span className="mt-3 px-4 py-1.5 rounded-full bg-slate-950/80 border border-white/20 text-xs font-bold text-white shadow-xl backdrop-blur-md group-hover/poster:bg-amber-500 group-hover/poster:text-slate-950 transition-all">
                           Watch Reel Video
                         </span>
@@ -268,19 +268,13 @@ export default function InstagramReelsSection() {
                     </Button>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             );
           })}
         </div>
 
         {/* Global Instagram Channel CTA */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-14 text-center"
-        >
+        <div className="mt-14 text-center">
           <Button
             size="lg"
             onClick={() => window.open(instagram_url, "_blank")}
@@ -291,7 +285,7 @@ export default function InstagramReelsSection() {
             <span>Follow @ktr_cycleworld_tirunelveli on Instagram</span>
             <ExternalLink className="w-4 h-4 ml-1" />
           </Button>
-        </motion.div>
+        </div>
 
       </div>
     </section>

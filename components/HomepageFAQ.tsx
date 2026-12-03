@@ -16,7 +16,7 @@ export default function HomepageFAQ() {
       <div className="max-w-4xl mx-auto px-4 md:px-6">
         <div className="text-center mb-10">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 font-semibold text-xs uppercase tracking-wider mb-3">
-            <HelpCircle className="w-3.5 h-3.5 text-amber-600" />
+            <HelpCircle className="w-3.5 h-3.5 text-amber-700" />
             Frequently Asked Questions
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
@@ -42,7 +42,7 @@ export default function HomepageFAQ() {
                 >
                   <span>{faq.question}</span>
                   <ChevronDown
-                    className={`w-5 h-5 text-amber-600 shrink-0 transition-transform duration-300 ${
+                    className={`w-5 h-5 text-amber-700 shrink-0 transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />
