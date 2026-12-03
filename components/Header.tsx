@@ -2,10 +2,10 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { motion, AnimatePresence } from "framer-motion";
 import CategoryCarousel from "./CategoryCarousel";
 
 export default function Header() {
@@ -77,16 +77,18 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" data-testid="link-home" onClick={scrollToTop}>
             <div className="flex items-center gap-2 hover-elevate active-elevate-2 px-3 py-2 rounded-xl transition-all cursor-pointer">
-              <img 
-                src="/assets/generated_images/ktr_cycle_logo.jpg" 
-                alt="KTR Cycle World Logo" 
+              <Image
+                src="/assets/generated_images/ktr_cycle_logo.jpg"
+                alt="KTR Cycle World Logo"
                 width={48}
                 height={40}
+                sizes="48px"
+                loading="eager"
                 className="w-8 h-6 sm:w-10 sm:h-8 md:w-12 md:h-10 object-contain"
                 title="KTR Cycle World - Leading Cycle Shop in South Tamil Nadu"
               />
               <span className="text-base sm:text-lg md:text-xl font-heading font-black tracking-tight text-foreground">
-                KTR <span className="text-primary font-black">Cycle World</span>
+                KTR <span className="text-amber-700 dark:text-amber-400 font-black">Cycle World</span>
               </span>
             </div>
           </Link>
@@ -97,8 +99,8 @@ export default function Header() {
                 <div
                   className={`px-4 py-2 rounded-xl font-semibold text-sm tracking-wide transition-all hover-elevate active-elevate-2 cursor-pointer ${
                     isActive(link.href)
-                      ? "text-primary bg-primary/10 font-bold"
-                      : "text-foreground hover:text-primary"
+                      ? "text-amber-800 dark:text-amber-300 bg-primary/15 font-bold"
+                      : "text-foreground hover:text-amber-700 dark:hover:text-amber-400"
                   }`}
                   onClick={scrollToTop}
                 >
@@ -129,46 +131,38 @@ export default function Header() {
           </Button>
         </div>
 
-        <AnimatePresence>
-          {mobileMenuOpen && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.3 }}
-              className="md:hidden overflow-hidden"
-            >
-              <div className="py-4 space-y-2">
-                {navLinks.map((link) => (
-                  <Link key={link.href} href={link.href} data-testid={`link-mobile-${link.label.toLowerCase()}`}>
-                    <div
-                      className={`block px-4 py-3 rounded-xl font-medium transition-all hover-elevate active-elevate-2 cursor-pointer ${
-                        isActive(link.href)
-                          ? "text-primary bg-primary/10"
-                          : "text-foreground"
-                      }`}
-                      onClick={() => {
-                        setMobileMenuOpen(false);
-                        scrollToTop();
-                      }}
-                    >
-                      {link.label}
-                    </div>
-                  </Link>
-                ))}
-                <Button
-                  variant="default"
-                  size="default"
-                  className="w-full rounded-full mt-2"
-                  onClick={scrollToShowroom}
-                  data-testid="button-visit-showroom-mobile"
-                >
-                  Visit Showroom
-                </Button>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
+        {mobileMenuOpen && (
+          <div className="md:hidden overflow-hidden animate-in fade-in slide-in-from-top-2 duration-200">
+            <div className="py-4 space-y-2">
+              {navLinks.map((link) => (
+                <Link key={link.href} href={link.href} data-testid={`link-mobile-${link.label.toLowerCase()}`}>
+                  <div
+                    className={`block px-4 py-3 rounded-xl font-medium transition-all hover-elevate active-elevate-2 cursor-pointer ${
+                      isActive(link.href)
+                        ? "text-amber-800 dark:text-amber-300 bg-primary/15"
+                        : "text-foreground"
+                    }`}
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      scrollToTop();
+                    }}
+                  >
+                    {link.label}
+                  </div>
+                </Link>
+              ))}
+              <Button
+                variant="default"
+                size="default"
+                className="w-full rounded-full mt-2"
+                onClick={scrollToShowroom}
+                data-testid="button-visit-showroom-mobile"
+              >
+                Visit Showroom
+              </Button>
+            </div>
+          </div>
+        )}
       </nav>
     </header>
   );

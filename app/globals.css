@@ -149,6 +149,16 @@
   .animate-float {
     animation: float 3s ease-in-out infinite;
   }
+
+  /* Pure CSS horizontal marquee for brand slider */
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    animation: marquee 50s linear infinite;
+    will-change: transform;
+  }
 }
 
 /* Respect reduced motion preferences */

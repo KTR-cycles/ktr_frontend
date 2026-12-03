@@ -119,15 +119,6 @@ export default function RootLayout({
 
   return (
     <html lang="en" suppressHydrationWarning className={`${inter.variable} ${plusJakarta.variable}`}>
-      <head>
-        <link
-          rel="preload"
-          as="image"
-          href="/images/banners/hercules_brute_banner.webp"
-          type="image/webp"
-          fetchPriority="high"
-        />
-      </head>
       <body suppressHydrationWarning className="min-h-screen flex flex-col bg-background font-sans antialiased">
         {gtmId && (
           <>

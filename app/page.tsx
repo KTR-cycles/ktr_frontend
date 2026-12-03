@@ -105,7 +105,7 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <main className="w-full" id="main-content">
+      <div className="w-full">
         {/* Category quick-access strip */}
         <CategoryCarousel />
 
@@ -137,7 +137,7 @@ export default function HomePage() {
 
         {/* Showroom map + hours */}
         <GoogleMap />
-      </main>
+      </div>
     </>
   );
 }

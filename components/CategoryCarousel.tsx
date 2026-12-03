@@ -1,7 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useRouter } from "next/navigation";
+import Image from "next/image";
+import Link from "next/link";
 import { Sparkles, ArrowRight } from "lucide-react";
 import type { Category } from "@/types";
 
@@ -90,12 +90,7 @@ const getCategoryImage = (categoryName: string, apiImage?: string): string | und
 };
 
 export default function CategoryCarousel() {
-  const router = useRouter();
   const categories = HARDCODED_CATEGORIES;
-
-  const handleCategoryClick = (category: Category) => {
-    router.push(`/products?category=${encodeURIComponent(category.category_id)}`);
-  };
 
   if (!categories || categories.length === 0) {
     return null;
@@ -114,50 +109,48 @@ export default function CategoryCarousel() {
             <Sparkles className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
             <span>Explore Categories</span>
           </div>
-          <button 
-            onClick={() => router.push('/products')} 
+          <Link
+            href="/products"
             className="text-[11px] sm:text-xs font-semibold text-slate-400 hover:text-amber-400 transition-colors flex items-center gap-1 group"
           >
             <span>View All</span>
             <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
-          </button>
+          </Link>
         </div>
 
         {/* 5-Column Non-Slider Responsive Grid */}
         <div className="grid grid-cols-5 gap-1.5 sm:gap-4 md:gap-6 items-start justify-items-center">
-          {categories.map((category: CategoryItem, index: number) => (
-            <motion.button
+          {categories.map((category: CategoryItem) => (
+            <Link
               key={category.category_id}
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: index * 0.05 }}
-              onClick={() => handleCategoryClick(category)}
-              className="w-full max-w-[120px] flex flex-col items-center gap-1.5 p-1.5 sm:p-2.5 rounded-2xl transition-all duration-300 hover:bg-slate-800/80 focus:outline-none group active:scale-95"
+              href={`/products?category=${encodeURIComponent(category.category_id)}`}
+              className="w-full max-w-[120px] flex flex-col items-center gap-1.5 p-1.5 sm:p-2.5 rounded-2xl transition-all duration-300 hover:bg-slate-800/80 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 group active:scale-95"
             >
               <div className="relative">
                 {/* Micro Badge */}
                 {category.badge && (
-                  <span className="absolute -top-1.5 -right-1 z-10 px-1 sm:px-1.5 py-0.5 rounded-full text-[8px] sm:text-[9px] font-black uppercase tracking-wider bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 shadow-md ring-1 ring-slate-900">
+                  <span className="absolute -top-1.5 -right-1 z-20 px-1 sm:px-1.5 py-0.5 rounded-full text-[8px] sm:text-[9px] font-black uppercase tracking-wider bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 shadow-md ring-1 ring-slate-900">
                     {category.badge}
                   </span>
                 )}
 
                 {/* Category Circular Image Container */}
                 <div className="relative w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-full overflow-hidden bg-slate-800 flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_20px_rgba(245,158,11,0.35)] ring-2 ring-slate-700/80 group-hover:ring-amber-400">
+                  <div className="absolute inset-0 shimmer opacity-25" aria-hidden="true" />
                   {(() => {
                     const imageUrl = getCategoryImage(category.name, category.image);
                     return imageUrl ? (
-                      <img
+                      <Image
                         src={imageUrl}
-                        alt={category.name}
+                        alt=""
                         width={80}
                         height={80}
-                        loading="lazy"
-                        decoding="async"
-                        className="w-full h-full object-cover group-hover:scale-110 group-hover:brightness-110 transition-all duration-500"
+                        sizes="(max-width: 640px) 48px, (max-width: 768px) 64px, 80px"
+                        loading="eager"
+                        className="relative z-10 w-full h-full object-cover group-hover:scale-110 group-hover:brightness-110 transition-all duration-500"
                       />
                     ) : (
-                      <div className="w-full h-full rounded-full bg-gradient-to-br from-amber-500/20 to-amber-500/5 flex items-center justify-center">
+                      <div className="relative z-10 w-full h-full rounded-full bg-gradient-to-br from-amber-500/20 to-amber-500/5 flex items-center justify-center">
                         <span className="text-amber-400 font-black text-xs sm:text-base md:text-lg">
                           {category.name.charAt(0).toUpperCase()}
                         </span>
@@ -171,7 +164,7 @@ export default function CategoryCarousel() {
               <span className="text-[10px] sm:text-xs md:text-sm font-bold text-center text-slate-200 group-hover:text-amber-400 transition-colors leading-tight tracking-tight line-clamp-1 sm:line-clamp-none">
                 {category.name}
               </span>
-            </motion.button>
+            </Link>
           ))}
         </div>
 

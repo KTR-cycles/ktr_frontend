@@ -7,23 +7,21 @@ import LoadingSpinner from "./LoadingSpinner";
 function NavigationLoaderContent() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [initialLoading, setInitialLoading] = useState(true);
   const [navLoading, setNavLoading] = useState(false);
-
-  // Initial page load animation timer
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setInitialLoading(false);
-    }, 700);
-    return () => clearTimeout(timer);
-  }, []);
 
   // Route change reset
   useEffect(() => {
     setNavLoading(false);
   }, [pathname, searchParams]);
 
-  // Click listener for link navigation
+  // Safety timeout so navigation overlay never gets stuck if route didn't change
+  useEffect(() => {
+    if (!navLoading) return;
+    const timeout = setTimeout(() => setNavLoading(false), 5000);
+    return () => clearTimeout(timeout);
+  }, [navLoading]);
+
+  // Click listener for link navigation (CSR transitions)
   useEffect(() => {
     const handleAnchorClick = (event: MouseEvent) => {
       const target = event.target as HTMLElement;
@@ -53,14 +51,14 @@ function NavigationLoaderContent() {
     };
   }, []);
 
-  if (!initialLoading && !navLoading) return null;
+  if (!navLoading) return null;
 
-  return <LoadingSpinner />;
+  return <LoadingSpinner fullscreen />;
 }
 
 export default function NavigationLoader() {
   return (
-    <Suspense fallback={<LoadingSpinner />}>
+    <Suspense fallback={null}>
       <NavigationLoaderContent />
     </Suspense>
   );

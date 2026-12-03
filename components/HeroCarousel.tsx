@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { motion, AnimatePresence } from "framer-motion";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
 
 interface Slide {
@@ -25,7 +25,6 @@ export default function HeroCarousel({ slides }: HeroCarouselProps) {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
     Autoplay({ delay: 5000, stopOnInteraction: false }),
   ]);
-  const router = useRouter();
   const [selectedIndex, setSelectedIndex] = useState(0);
 
   const onSelect = useCallback(() => {
@@ -51,78 +50,55 @@ export default function HeroCarousel({ slides }: HeroCarouselProps) {
   }, [emblaApi, onSelect]);
 
   return (
-    <div className="relative w-full aspect-[16/9] sm:aspect-[1.92/1] max-h-[620px] overflow-hidden group select-none bg-slate-950">
+    <div className="relative w-full aspect-[16/9] sm:aspect-[1.92/1] max-h-[620px] overflow-hidden group select-none bg-slate-900">
       <div className="overflow-hidden w-full h-full" ref={emblaRef}>
         <div className="flex w-full h-full">
           {slides.map((slide, index) => (
-            <div
+            <Link
               key={index}
-              className="flex-[0_0_100%] min-w-0 relative w-full h-full cursor-pointer"
-              onClick={() => {
-                if (slide.link) router.push(slide.link);
-                else router.push('/products');
-              }}
+              href={slide.link || "/products"}
+              className="flex-[0_0_100%] min-w-0 relative w-full h-full block cursor-pointer"
               title={slide.title || "View details"}
             >
-              <div className="relative w-full h-full">
-                <img
+              <div className="relative w-full h-full bg-slate-900">
+                <div className="absolute inset-0 shimmer opacity-30" aria-hidden="true" />
+                <Image
                   src={slide.image}
                   alt={slide.alt || slide.title || `KTR Cycle World Banner ${index + 1}`}
                   width={1920}
                   height={1000}
-                  loading={index === 0 ? "eager" : "lazy"}
-                  fetchPriority={index === 0 ? "high" : "low"}
+                  sizes="100vw"
+                  preload={index === 0}
+                  loading={index === 0 ? undefined : "lazy"}
                   decoding="async"
-                  className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.01]"
+                  className="relative z-10 w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.01]"
                 />
                 {slide.quote && (
                   <>
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/40 to-slate-950/20 backdrop-blur-[1px]" />
-                    <AnimatePresence mode="wait">
-                      {selectedIndex === index && (
-                        <motion.div
-                          initial={{ opacity: 0, y: 25 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -25 }}
-                          transition={{ duration: 0.6, ease: "easeOut" }}
-                          className="absolute inset-0 flex flex-col items-center justify-center text-center px-4"
-                        >
-                          <motion.span
-                            initial={{ opacity: 0, scale: 0.9 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            transition={{ delay: 0.1, duration: 0.4 }}
-                            className="inline-block px-4 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30 text-xs sm:text-sm font-semibold tracking-wide mb-3 backdrop-blur-md"
-                          >
-                            KTR CYCLE WORLD • TIRUNELVELI
-                          </motion.span>
-                          <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-3 sm:mb-4 drop-shadow-2xl max-w-4xl px-4 leading-tight tracking-tight">
-                            {slide.quote}
-                          </h2>
-                          {slide.author && (
-                            <p className="text-sm sm:text-base md:text-xl lg:text-2xl text-white/90 font-light italic drop-shadow-lg px-4 mb-2">
-                              — {slide.author}
-                            </p>
-                          )}
-                          <Button
-                            variant="default"
-                            size="default"
-                            className="mt-4 sm:mt-6 rounded-full px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-2xl transition-all duration-300 flex items-center gap-2 group/btn"
-                            data-testid="button-explore-cycles"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              router.push(slide.link || '/products');
-                            }}
-                          >
-                            <span>Explore Our Cycles</span>
-                            <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-                          </Button>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                    <div className="absolute inset-0 z-10 bg-gradient-to-t from-slate-950/80 via-slate-950/40 to-slate-950/20 backdrop-blur-[1px]" />
+                    {selectedIndex === index && (
+                      <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-4 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                        <span className="inline-block px-4 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30 text-xs sm:text-sm font-semibold tracking-wide mb-3 backdrop-blur-md">
+                          KTR CYCLE WORLD • TIRUNELVELI
+                        </span>
+                        <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-3 sm:mb-4 drop-shadow-2xl max-w-4xl px-4 leading-tight tracking-tight">
+                          {slide.quote}
+                        </h2>
+                        {slide.author && (
+                          <p className="text-sm sm:text-base md:text-xl lg:text-2xl text-white/90 font-light italic drop-shadow-lg px-4 mb-2">
+                            — {slide.author}
+                          </p>
+                        )}
+                        <span className="mt-4 sm:mt-6 rounded-full px-6 sm:px-8 py-3 sm:py-3.5 text-sm sm:text-base font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-2xl transition-all duration-300 inline-flex items-center gap-2 group/btn">
+                          <span>Explore Our Cycles</span>
+                          <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                        </span>
+                      </div>
+                    )}
                   </>
                 )}
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>
