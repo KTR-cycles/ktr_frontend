@@ -1,10 +1,18 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { MessageCircle, Instagram } from "lucide-react";
 import { buildWhatsappUrl, DEFAULT_WHATSAPP_MESSAGE, instagram_url } from "@/utils/config";
 import { trackWhatsAppLead } from "@/lib/analytics";
 
 export default function StickyContactButtons() {
+  const pathname = usePathname();
+
+  // Hide floating contact buttons on product details pages to prevent accidental clicks over page CTAs
+  if (pathname?.startsWith("/product/")) {
+    return null;
+  }
+
   return (
     <div className="fixed bottom-4 right-3 sm:bottom-6 sm:right-4 z-50 flex flex-col items-end gap-2.5 pointer-events-auto">
       {/* WhatsApp */}
