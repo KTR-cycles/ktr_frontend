@@ -539,7 +539,10 @@
     "id": "prod_007",
     "product_id": "prod_007",
     "slug": "hercules-redeem-26t-dd-ibc",
-    "legacy_slugs": [],
+    "legacy_slugs": [
+      "hercules-redeem-26t-dd-ibc",
+      "hercules-redeem-26t-dd-ibc-2"
+    ],
     "name": "HERCULES REDEEM 26T DD IBC",
     "brand": "HERCULES",
     "category_id": "cat_002",
@@ -990,7 +993,7 @@
     "brand": "STRYDER",
     "category_id": "cat_003",
     "images": [
-      "/images/products/prod_054_1.jpg"
+      "/images/placeholder.png"
     ],
     "color": "",
     "frame_size": "",
@@ -2148,23 +2151,19 @@
   {
     "id": "prod_025",
     "product_id": "prod_025",
-    "slug": "hercules-redeem-26t-dd-ibc-2",
-    "legacy_slugs": [
-      "hercules-redeem-26t-dd-ibc"
-    ],
-    "name": "HERCULES REDEEM 26T DD IBC",
+    "slug": "hercules-cladeo-fx-dd",
+    "legacy_slugs": [],
+    "name": "Hercules Cladeo FX DD",
     "brand": "HERCULES",
     "category_id": "cat_002",
     "images": [
-      "/images/products/prod_007_1_1295bKlnKv1gLnVffE363PZp8yS-r4L7M.jpg",
-      "/images/products/prod_007_2_1HgKK9H3WWQoZFDe_WHitU32hdS5LYkPL.jpg",
-      "/images/products/prod_007_3_1LhAgGSX3laKHOo6kTc8DFb9ZClzPc6Ei.jpg"
+      "/images/products/prod_025_1_1GZVfn2c-Gzbz7FCNRqjPDk3iL-8Ga4TP.jpg"
     ],
     "color": "",
     "frame_size": "",
     "cycle_size": "26T",
-    "original_price": 8800,
-    "discounted_price": 8100,
+    "original_price": 11300,
+    "discounted_price": 10600,
     "featured": false,
     "age_group": "12-15 Years",
     "short_description": "Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and sleek geometry for daily commutes and fitness rides.",
@@ -2202,39 +2201,39 @@
     ],
     "features": [
       "Ergonomically engineered High-Tensile Carbon Steel Frame for strength, balance, and long service life.",
-      "High-stopping power Front & Rear Mechanical Power Brakes for reliable braking in dry and wet conditions.",
+      "High-stopping power Dual Mechanical Disc Brakes (Front & Rear) for reliable braking in dry and wet conditions.",
       "Heavy-duty double-wall rims paired with high-grip, anti-skid rubber tires.",
       "Anatomically designed PU cushioned saddle with quick-release height adjustment."
     ],
     "seo": {
-      "title": "Hercules Redeem 26T DD IBC | Adult Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 26T DD IBC at ₹8,200. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
-      "canonical": "/product/hercules-redeem-26t-dd-ibc-2",
+      "title": "Hercules Cladeo FX DD | Adult Cycle | KTR Cycle World",
+      "description": "Buy Hercules Cladeo FX DD at ₹10,600. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and s…",
+      "canonical": "/product/hercules-cladeo-fx-dd",
       "keywords": [
-        "Hercules Redeem 26T DD IBC",
+        "Hercules Cladeo FX DD",
         "Hercules cycle",
         "Hercules ",
         " Tirunelveli",
         "buy cycle Tirunelveli",
         "KTR Cycle World",
-        " 15+ Years",
+        " 12-15 Years",
         "cycles in Tirunelveli"
       ],
       "robots": "index,follow"
     },
     "og": {
-      "title": "Hercules Redeem 26T DD IBC | Adult Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 26T DD IBC at ₹8,200. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
+      "title": "Hercules Cladeo FX DD | Adult Cycle | KTR Cycle World",
+      "description": "Buy Hercules Cladeo FX DD at ₹10,600. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and s…",
       "type": "product",
-      "image": "/images/products/prod_007_1_1295bKlnKv1gLnVffE363PZp8yS-r4L7M.jpg",
-      "url": "/product/hercules-redeem-26t-dd-ibc-2",
+      "image": "/images/products/prod_025_1_1GZVfn2c-Gzbz7FCNRqjPDk3iL-8Ga4TP.jpg",
+      "url": "/product/hercules-cladeo-fx-dd",
       "site_name": "KTR Cycle World"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Hercules Redeem 26T DD IBC | Adult Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 26T DD IBC at ₹8,200. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), a…",
-      "image": "/images/products/prod_007_1_1295bKlnKv1gLnVffE363PZp8yS-r4L7M.jpg"
+      "title": "Hercules Cladeo FX DD | Adult Cycle | KTR Cycle World",
+      "description": "Buy Hercules Cladeo FX DD at ₹10,600. Durable and stylish adult cycle engineered with Hi-Tensile Steel Frame, Dual Mechanical Disc Brakes (Front & Rear), and s…",
+      "image": "/images/products/prod_025_1_1GZVfn2c-Gzbz7FCNRqjPDk3iL-8Ga4TP.jpg"
     }
   },
   {
@@ -3491,6 +3490,94 @@
   {
     "id": "prod_040",
     "product_id": "prod_040",
+    "slug": "bsa-jiffy-16t",
+    "legacy_slugs": [],
+    "name": "BSA JIFFY 16T",
+    "brand": "BSA",
+    "category_id": "cat_001",
+    "images": [
+      "/images/products/prod_040_1_1rbmYxabth9jRsXnogooFGXohRDt2k3Fl.jpg"
+    ],
+    "color": "",
+    "frame_size": "",
+    "cycle_size": "16T",
+    "original_price": 5200,
+    "discounted_price": 4700,
+    "featured": false,
+    "age_group": "5-8 Years",
+    "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
+    "long_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
+    "description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
+    "specifications": [
+      {
+        "label": "Wheel Size",
+        "value": "16 Inches"
+      },
+      {
+        "label": "Frame Material",
+        "value": "High-Tensile  Steel Frame"
+      },
+      {
+        "label": "Brake System",
+        "value": "Calibrated Caliper Brakes with Child-Safe Levers"
+      },
+      {
+        "label": "Gears / Speed",
+        "value": "Single Speed Direct Drive"
+      },
+      {
+        "label": "Front Suspension",
+        "value": "Rigid Aerodynamic Steel Fork"
+      },
+      {
+        "label": "Target Age Group",
+        "value": "5-8 Years"
+      },
+      {
+        "label": "Ideal Location",
+        "value": "Urban Roads, Fitness Trails & City Commuting"
+      }
+    ],
+    "features": [
+      "Ergonomically engineered High-Tensile Carbon Steel Frame for strength, balance, and long service life.",
+      "High-stopping power Calibrated Caliper Brakes with Child-Safe Levers for reliable braking in dry and wet conditions.",
+      "Heavy-duty double-wall rims paired with high-grip, anti-skid rubber tires.",
+      "Anatomically designed PU cushioned saddle with quick-release height adjustment."
+    ],
+    "seo": {
+      "title": "BSA Jiffy 16T | Kids Cycle | KTR Cycle World",
+      "description": "Buy BSA Jiffy 16T at ₹4,700. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
+      "canonical": "/product/bsa-jiffy-16t",
+      "keywords": [
+        "BSA Jiffy 16T",
+        "BSA cycle",
+        "BSA ",
+        " Tirunelveli",
+        "buy cycle Tirunelveli",
+        "KTR Cycle World",
+        " 5-8 Years",
+        "cycles in Tirunelveli"
+      ],
+      "robots": "index,follow"
+    },
+    "og": {
+      "title": "BSA Jiffy 16T | Kids Cycle | KTR Cycle World",
+      "description": "Buy BSA Jiffy 16T at ₹4,700. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
+      "type": "product",
+      "image": "/images/products/prod_040_1_1rbmYxabth9jRsXnogooFGXohRDt2k3Fl.jpg",
+      "url": "/product/bsa-jiffy-16t",
+      "site_name": "KTR Cycle World"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "BSA Jiffy 16T | Kids Cycle | KTR Cycle World",
+      "description": "Buy BSA Jiffy 16T at ₹4,700. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
+      "image": "/images/products/prod_040_1_1rbmYxabth9jRsXnogooFGXohRDt2k3Fl.jpg"
+    }
+  },
+  {
+    "id": "prod_041",
+    "product_id": "prod_041",
     "slug": "bsa-zeeko-16t",
     "legacy_slugs": [],
     "name": "BSA ZEEKO 16T",
@@ -3577,8 +3664,8 @@
     }
   },
   {
-    "id": "prod_041",
-    "product_id": "prod_041",
+    "id": "prod_042",
+    "product_id": "prod_042",
     "slug": "stryder-hat-trik-16t-ibc",
     "legacy_slugs": [],
     "name": "STRYDER HAT TRIK 16T IBC",
@@ -3667,8 +3754,8 @@
     }
   },
   {
-    "id": "prod_042",
-    "product_id": "prod_042",
+    "id": "prod_043",
+    "product_id": "prod_043",
     "slug": "bsa-warbot-16t",
     "legacy_slugs": [],
     "name": "BSA Warbot 16T",
@@ -3756,8 +3843,8 @@
     }
   },
   {
-    "id": "prod_043",
-    "product_id": "prod_043",
+    "id": "prod_044",
+    "product_id": "prod_044",
     "slug": "keysto-friends-20t",
     "legacy_slugs": [],
     "name": "KEYSTO FRIENDS 20T",
@@ -3844,8 +3931,8 @@
     }
   },
   {
-    "id": "prod_044",
-    "product_id": "prod_044",
+    "id": "prod_045",
+    "product_id": "prod_045",
     "slug": "bsa-warbot-20t",
     "legacy_slugs": [],
     "name": "BSA Warbot 20T",
@@ -3933,8 +4020,8 @@
     }
   },
   {
-    "id": "prod_045",
-    "product_id": "prod_045",
+    "id": "prod_046",
+    "product_id": "prod_046",
     "slug": "oyekid-swag-20t-ibc",
     "legacy_slugs": [],
     "name": "OYEKID Swag 20T IBC",
@@ -4024,8 +4111,8 @@
     }
   },
   {
-    "id": "prod_046",
-    "product_id": "prod_046",
+    "id": "prod_047",
+    "product_id": "prod_047",
     "slug": "piller-tuscan-20t-dlx",
     "legacy_slugs": [
       "piller-tuscan-20t-dlx-2-2",
@@ -4117,8 +4204,8 @@
     }
   },
   {
-    "id": "prod_047",
-    "product_id": "prod_047",
+    "id": "prod_048",
+    "product_id": "prod_048",
     "slug": "bsa-bestie-20t",
     "legacy_slugs": [],
     "name": "BSA Bestie 20T",
@@ -4206,8 +4293,8 @@
     }
   },
   {
-    "id": "prod_048",
-    "product_id": "prod_048",
+    "id": "prod_049",
+    "product_id": "prod_049",
     "slug": "stryder-magnet-20t-fsdd",
     "legacy_slugs": [],
     "name": "STRYDER MAGNET 20T FSDD",
@@ -4306,8 +4393,8 @@
     }
   },
   {
-    "id": "prod_049",
-    "product_id": "prod_049",
+    "id": "prod_050",
+    "product_id": "prod_050",
     "slug": "stryder-elvis-pro-20t-fsdd",
     "legacy_slugs": [],
     "name": "STRYDER ELVIS PRO 20T FSDD",
@@ -4406,8 +4493,8 @@
     }
   },
   {
-    "id": "prod_050",
-    "product_id": "prod_050",
+    "id": "prod_051",
+    "product_id": "prod_051",
     "slug": "stryder-rexy-20t-nsdd",
     "legacy_slugs": [],
     "name": "STRYDER REXY 20T NSDD",
@@ -4503,8 +4590,8 @@
     }
   },
   {
-    "id": "prod_051",
-    "product_id": "prod_051",
+    "id": "prod_052",
+    "product_id": "prod_052",
     "slug": "stryder-trix-20t-ibc",
     "legacy_slugs": [],
     "name": "STRYDER  TRIX 20T IBC",
@@ -4593,8 +4680,8 @@
     }
   },
   {
-    "id": "prod_052",
-    "product_id": "prod_052",
+    "id": "prod_053",
+    "product_id": "prod_053",
     "slug": "stryder-war-cruiser-20t-vb-ibc",
     "legacy_slugs": [],
     "name": "STRYDER WAR CRUISER 20T VB IBC",
@@ -4682,8 +4769,8 @@
     }
   },
   {
-    "id": "prod_053",
-    "product_id": "prod_053",
+    "id": "prod_054",
+    "product_id": "prod_054",
     "slug": "stryder-hat-trik-20t-ibc",
     "legacy_slugs": [],
     "name": "STRYDER HAT TRIK 20T IBC",
@@ -4772,8 +4859,8 @@
     }
   },
   {
-    "id": "prod_054",
-    "product_id": "prod_054",
+    "id": "prod_055",
+    "product_id": "prod_055",
     "slug": "bsa-spinto-20t",
     "legacy_slugs": [],
     "name": "BSA Spinto 20T",
@@ -4862,8 +4949,8 @@
     }
   },
   {
-    "id": "prod_055",
-    "product_id": "prod_055",
+    "id": "prod_056",
+    "product_id": "prod_056",
     "slug": "bsa-hacker-20t",
     "legacy_slugs": [],
     "name": "BSA Hacker 20T",
@@ -4950,8 +5037,8 @@
     }
   },
   {
-    "id": "prod_056",
-    "product_id": "prod_056",
+    "id": "prod_057",
+    "product_id": "prod_057",
     "slug": "bsa-ambush-20t",
     "legacy_slugs": [],
     "name": "BSA Ambush 20T",
@@ -5038,8 +5125,8 @@
     }
   },
   {
-    "id": "prod_057",
-    "product_id": "prod_057",
+    "id": "prod_058",
+    "product_id": "prod_058",
     "slug": "bsa-mach-20t-vb",
     "legacy_slugs": [],
     "name": "BSA MACH 20T VB",
@@ -5126,11 +5213,11 @@
     }
   },
   {
-    "id": "prod_058",
-    "product_id": "prod_058",
-    "slug": "bsa-zeeki-20t",
+    "id": "prod_059",
+    "product_id": "prod_059",
+    "slug": "bsa-zeeko-20t",
     "legacy_slugs": [],
-    "name": "BSA ZEEKI 20T",
+    "name": "BSA ZEEKO 20T",
     "brand": "BSA",
     "category_id": "cat_001",
     "images": [
@@ -5183,11 +5270,11 @@
       "Anatomically designed PU cushioned saddle with quick-release height adjustment."
     ],
     "seo": {
-      "title": "BSA Zeeki 20T | Kids Cycle | KTR Cycle World",
-      "description": "Buy BSA Zeeki 20T at ₹4,800. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
-      "canonical": "/product/bsa-zeeki-20t",
+      "title": "BSA Zeeko 20T | Kids Cycle | KTR Cycle World",
+      "description": "Buy BSA Zeeko 20T at ₹4,800. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
+      "canonical": "/product/bsa-zeeko-20t",
       "keywords": [
-        "BSA Zeeki 20T",
+        "BSA Zeeko 20T",
         "BSA cycle",
         "BSA ",
         " Tirunelveli",
@@ -5199,23 +5286,23 @@
       "robots": "index,follow"
     },
     "og": {
-      "title": "BSA Zeeki 20T | Kids Cycle | KTR Cycle World",
-      "description": "Buy BSA Zeeki 20T at ₹4,800. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
+      "title": "BSA Zeeko 20T | Kids Cycle | KTR Cycle World",
+      "description": "Buy BSA Zeeko 20T at ₹4,800. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
       "type": "product",
       "image": "/images/products/prod_052_1_1N8LtVu-Gwi5xN1HJ0BlUfzJXVnn9nsFF.jpg",
-      "url": "/product/bsa-zeeki-20t",
+      "url": "/product/bsa-zeeko-20t",
       "site_name": "KTR Cycle World"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "BSA Zeeki 20T | Kids Cycle | KTR Cycle World",
-      "description": "Buy BSA Zeeki 20T at ₹4,800. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
+      "title": "BSA Zeeko 20T | Kids Cycle | KTR Cycle World",
+      "description": "Buy BSA Zeeko 20T at ₹4,800. Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic…",
       "image": "/images/products/prod_052_1_1N8LtVu-Gwi5xN1HJ0BlUfzJXVnn9nsFF.jpg"
     }
   },
   {
-    "id": "prod_059",
-    "product_id": "prod_059",
+    "id": "prod_060",
+    "product_id": "prod_060",
     "slug": "bsa-roamer-20t",
     "legacy_slugs": [],
     "name": "BSA Roamer 20T",
@@ -5302,8 +5389,8 @@
     }
   },
   {
-    "id": "prod_060",
-    "product_id": "prod_060",
+    "id": "prod_061",
+    "product_id": "prod_061",
     "slug": "toronto-skywalk-20t",
     "legacy_slugs": [],
     "name": "TORONTO SKYWALK 20T",
@@ -5390,8 +5477,8 @@
     }
   },
   {
-    "id": "prod_061",
-    "product_id": "prod_061",
+    "id": "prod_062",
+    "product_id": "prod_062",
     "slug": "piller-tuscan-20t-dlx-2",
     "legacy_slugs": [
       "piller-tuscan-20t-dlx-2-2",
@@ -5483,8 +5570,8 @@
     }
   },
   {
-    "id": "prod_062",
-    "product_id": "prod_062",
+    "id": "prod_063",
+    "product_id": "prod_063",
     "slug": "avon-inspiro-20t-dx-ibc",
     "legacy_slugs": [],
     "name": "AVON INSPIRO 20T DX IBC",
@@ -5499,7 +5586,7 @@
     "frame_size": "",
     "cycle_size": "20T",
     "original_price": 7900,
-    "discounted_price": 670,
+    "discounted_price": 6700,
     "featured": true,
     "age_group": "8-12 Years",
     "short_description": "Sturdy and safe kids cycle designed for young riders (8-12 Years). Equipped with anti-skid tires, full chain guard, and ergonomic safety grips.",
@@ -5574,8 +5661,8 @@
     }
   },
   {
-    "id": "prod_063",
-    "product_id": "prod_063",
+    "id": "prod_064",
+    "product_id": "prod_064",
     "slug": "bsa-kinder-20t",
     "legacy_slugs": [],
     "name": "BSA KINDER 20T",
@@ -5663,8 +5750,8 @@
     }
   },
   {
-    "id": "prod_064",
-    "product_id": "prod_064",
+    "id": "prod_065",
+    "product_id": "prod_065",
     "slug": "bsa-rocket-ic-20t-cb-ibc",
     "legacy_slugs": [],
     "name": "BSA ROCKET IC 20T CB IBC",
@@ -5751,8 +5838,8 @@
     }
   },
   {
-    "id": "prod_065",
-    "product_id": "prod_065",
+    "id": "prod_066",
+    "product_id": "prod_066",
     "slug": "bsa-rocket-20t-3t-fs-dd",
     "legacy_slugs": [],
     "name": "BSA ROCKET 20T 3T FS DD",
@@ -5839,8 +5926,8 @@
     }
   },
   {
-    "id": "prod_066",
-    "product_id": "prod_066",
+    "id": "prod_067",
+    "product_id": "prod_067",
     "slug": "popstar-florence-20t",
     "legacy_slugs": [],
     "name": "POPSTAR FLORENCE 20T",
@@ -5927,8 +6014,8 @@
     }
   },
   {
-    "id": "prod_067",
-    "product_id": "prod_067",
+    "id": "prod_068",
+    "product_id": "prod_068",
     "slug": "ninety-one-champ-20t",
     "legacy_slugs": [],
     "name": "NINETY ONE  CHAMP 20T",
@@ -6015,8 +6102,8 @@
     }
   },
   {
-    "id": "prod_068",
-    "product_id": "prod_068",
+    "id": "prod_069",
+    "product_id": "prod_069",
     "slug": "aoki-street-gost",
     "legacy_slugs": [],
     "name": "AOKI STREET GOST",
@@ -6123,8 +6210,8 @@
     }
   },
   {
-    "id": "prod_069",
-    "product_id": "prod_069",
+    "id": "prod_070",
+    "product_id": "prod_070",
     "slug": "beeride-luminious-26t-fsdd-ec",
     "legacy_slugs": [],
     "name": "BEERIDE Luminious 26T FSDD EC",
@@ -6231,8 +6318,8 @@
     }
   },
   {
-    "id": "prod_070",
-    "product_id": "prod_070",
+    "id": "prod_071",
+    "product_id": "prod_071",
     "slug": "aoki-street-mamba-ec",
     "legacy_slugs": [],
     "name": "AOKI STREET MAMBA EC",
@@ -6341,8 +6428,8 @@
     }
   },
   {
-    "id": "prod_071",
-    "product_id": "prod_071",
+    "id": "prod_072",
+    "product_id": "prod_072",
     "slug": "raleigh-e-surge-ss-eco-ec",
     "legacy_slugs": [],
     "name": "RALEIGH E-SURGE S/S ECO EC",
@@ -6446,8 +6533,8 @@
     }
   },
   {
-    "id": "prod_072",
-    "product_id": "prod_072",
+    "id": "prod_073",
+    "product_id": "prod_073",
     "slug": "montra-hypno-pro-27t-ec",
     "legacy_slugs": [],
     "name": "MONTRA HYPNO PRO 27T EC",
@@ -6460,8 +6547,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "27.5T",
-    "original_price": 37500,
-    "discounted_price": 36800,
+    "original_price": 38500,
+    "discounted_price": 37500,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Montra Hypno PRO 27T EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -6551,8 +6638,8 @@
     }
   },
   {
-    "id": "prod_073",
-    "product_id": "prod_073",
+    "id": "prod_074",
+    "product_id": "prod_074",
     "slug": "hercules-shurveer-ec",
     "legacy_slugs": [],
     "name": "Hercules Shurveer EC",
@@ -6564,7 +6651,7 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "28T",
-    "original_price": 24000,
+    "original_price": 23500,
     "discounted_price": 23500,
     "featured": false,
     "age_group": "15+ Years",
@@ -6656,11 +6743,121 @@
     }
   },
   {
-    "id": "prod_074",
-    "product_id": "prod_074",
-    "slug": "hercules-yuvolt-sr",
+    "id": "prod_075",
+    "product_id": "prod_075",
+    "slug": "hercules-yuvolt-sr-26x15",
     "legacy_slugs": [],
-    "name": "Hercules Yuvolt Sr",
+    "name": "Hercules Yuvolt Sr 26X1.5",
+    "brand": "HERCULES",
+    "category_id": "cat_005",
+    "images": [
+      "/images/products/prod_075_1_1vrplGyj1dPrzGaCDiTxcs0XczMmiB058.jpg",
+      "/images/products/prod_075_2_1oaiYZXxaYoVjBQ81JcmvtEd7q_ebAz0H.jpg"
+    ],
+    "color": "",
+    "frame_size": "",
+    "cycle_size": "26T",
+    "original_price": 24300,
+    "discounted_price": 24000,
+    "featured": false,
+    "age_group": "15+ Years",
+    "short_description": "Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
+    "long_description": "Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
+    "description": "Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
+    "specifications": [
+      {
+        "label": "Wheel Size",
+        "value": "Standard Size"
+      },
+      {
+        "label": "Frame Material",
+        "value": "High-Tensile Steel Frame"
+      },
+      {
+        "label": "Brake System",
+        "value": "Front & Rear Mechanical Caliber Brakes"
+      },
+      {
+        "label": "Gears / Speed",
+        "value": "Single Speed Direct Drive"
+      },
+      {
+        "label": "Front Suspension",
+        "value": "Rigid Aerodynamic Steel Fork"
+      },
+      {
+        "label": "Target Age Group",
+        "value": "15+ Years"
+      },
+      {
+        "label": "Ideal Location",
+        "value": "Urban Roads, Fitness Trails & City Commuting"
+      },
+      {
+        "label": "Motor Type",
+        "value": "36V 250W High-Torque Rear Hub BLDC Motor"
+      },
+      {
+        "label": "Battery Unit",
+        "value": "Removable 36V 6Ah Lithium-Ion LFP Battery Pack"
+      },
+      {
+        "label": "Riding Modes",
+        "value": "Pedal Assist (PAS) & Pure Throttle Mode"
+      },
+      {
+        "label": "Top Speed",
+        "value": "Up to 25 km/h"
+      },
+      {
+        "label": "Mileage charge",
+        "value": "Upto 20 kms on Throttle Mode & 25 kms on Pedal Assist"
+      }
+    ],
+    "features": [
+      "Ergonomically engineered High-Tensile Carbon Steel Frame for strength, balance, and long service life.",
+      "High-stopping power Front & Rear Mechanical Power Brakes for reliable braking in dry and wet conditions.",
+      "Heavy-duty double-wall rims paired with high-grip, anti-skid rubber tires.",
+      "Anatomically designed PU cushioned saddle with quick-release height adjustment.",
+      "Dual riding modes with intelligent pedal assist sensors and LED battery dashboard."
+    ],
+    "seo": {
+      "title": "Hercules Yuvolt Sr 26x1.5 | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr 26x1.5 at ₹24,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium batt…",
+      "canonical": "/product/hercules-yuvolt-sr-26x15",
+      "keywords": [
+        "Hercules Yuvolt Sr 26x1.5",
+        "Hercules cycle",
+        "Hercules ",
+        " Tirunelveli",
+        "buy cycle Tirunelveli",
+        "KTR Cycle World",
+        " 15+ Years",
+        "cycles in Tirunelveli"
+      ],
+      "robots": "index,follow"
+    },
+    "og": {
+      "title": "Hercules Yuvolt Sr 26x1.5 | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr 26x1.5 at ₹24,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium batt…",
+      "type": "product",
+      "image": "/images/products/prod_075_1_1vrplGyj1dPrzGaCDiTxcs0XczMmiB058.jpg",
+      "url": "/product/hercules-yuvolt-sr-26x15",
+      "site_name": "KTR Cycle World"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Hercules Yuvolt Sr 26x1.5 | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr 26x1.5 at ₹24,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium batt…",
+      "image": "/images/products/prod_075_1_1vrplGyj1dPrzGaCDiTxcs0XczMmiB058.jpg"
+    }
+  },
+  {
+    "id": "prod_076",
+    "product_id": "prod_076",
+    "slug": "hercules-yuvolt-sr-28x15",
+    "legacy_slugs": [],
+    "name": "Hercules Yuvolt Sr 28X1.5",
     "brand": "HERCULES",
     "category_id": "cat_005",
     "images": [
@@ -6688,7 +6885,7 @@
       },
       {
         "label": "Brake System",
-        "value": "Front & Rear Mechanical Power Brakes"
+        "value": "Front & Rear Mechanical Caliber Brakes"
       },
       {
         "label": "Gears / Speed",
@@ -6721,6 +6918,10 @@
       {
         "label": "Top Speed",
         "value": "Up to 25 km/h"
+      },
+      {
+        "label": "Range",
+        "value": "Travel Range Up to 35 km on a single charge"
       }
     ],
     "features": [
@@ -6731,11 +6932,11 @@
       "Dual riding modes with intelligent pedal assist sensors and LED battery dashboard."
     ],
     "seo": {
-      "title": "Hercules Yuvolt Sr | Electric Cycle | KTR Cycle World",
-      "description": "Buy Hercules Yuvolt Sr at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, de…",
-      "canonical": "/product/hercules-yuvolt-sr",
+      "title": "Hercules Yuvolt Sr 28x1.5 | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr 28x1.5 at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium batt…",
+      "canonical": "/product/hercules-yuvolt-sr-28x15",
       "keywords": [
-        "Hercules Yuvolt Sr",
+        "Hercules Yuvolt Sr 28x1.5",
         "Hercules cycle",
         "Hercules ",
         " Tirunelveli",
@@ -6747,23 +6948,23 @@
       "robots": "index,follow"
     },
     "og": {
-      "title": "Hercules Yuvolt Sr | Electric Cycle | KTR Cycle World",
-      "description": "Buy Hercules Yuvolt Sr at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, de…",
+      "title": "Hercules Yuvolt Sr 28x1.5 | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr 28x1.5 at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium batt…",
       "type": "product",
       "image": "/images/products/prod_074_1_1dDaRlgKkWM94y1m0tl38P7gIzKsIDC0U.jpg",
-      "url": "/product/hercules-yuvolt-sr",
+      "url": "/product/hercules-yuvolt-sr-28x15",
       "site_name": "KTR Cycle World"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Hercules Yuvolt Sr | Electric Cycle | KTR Cycle World",
-      "description": "Buy Hercules Yuvolt Sr at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, de…",
+      "title": "Hercules Yuvolt Sr 28x1.5 | Electric Cycle | KTR Cycle World",
+      "description": "Buy Hercules Yuvolt Sr 28x1.5 at ₹28,000. Hercules Yuvolt EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium batt…",
       "image": "/images/products/prod_074_1_1dDaRlgKkWM94y1m0tl38P7gIzKsIDC0U.jpg"
     }
   },
   {
-    "id": "prod_075",
-    "product_id": "prod_075",
+    "id": "prod_077",
+    "product_id": "prod_077",
     "slug": "hercules-hardstyle-pro-27t-ec",
     "legacy_slugs": [],
     "name": "HERCULES HARDSTYLE PRO 27T EC",
@@ -6775,7 +6976,7 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "27.5T",
-    "original_price": 28900,
+    "original_price": 28500,
     "discounted_price": 28500,
     "featured": false,
     "age_group": "15+ Years",
@@ -6866,8 +7067,8 @@
     }
   },
   {
-    "id": "prod_076",
-    "product_id": "prod_076",
+    "id": "prod_078",
+    "product_id": "prod_078",
     "slug": "hercules-brute-27t-fsdd-ec",
     "legacy_slugs": [],
     "name": "HERCULES BRUTE 27T FSDD  EC",
@@ -6879,8 +7080,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "27.5T",
-    "original_price": 30500,
-    "discounted_price": 29500,
+    "original_price": 29900,
+    "discounted_price": 29900,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Hercules Brute 27T FSDD EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -6970,8 +7171,8 @@
     }
   },
   {
-    "id": "prod_077",
-    "product_id": "prod_077",
+    "id": "prod_079",
+    "product_id": "prod_079",
     "slug": "stryder-26t-elevate-ec",
     "legacy_slugs": [],
     "name": "STRYDER 26T Elevate EC",
@@ -7077,8 +7278,8 @@
     }
   },
   {
-    "id": "prod_078",
-    "product_id": "prod_078",
+    "id": "prod_080",
+    "product_id": "prod_080",
     "slug": "bsa-viona-26t-ec",
     "legacy_slugs": [],
     "name": "BSA VIONA 26T EC",
@@ -7183,8 +7384,8 @@
     }
   },
   {
-    "id": "prod_079",
-    "product_id": "prod_079",
+    "id": "prod_081",
+    "product_id": "prod_081",
     "slug": "maeve-26t-ec",
     "legacy_slugs": [],
     "name": "MAEVE 26T EC",
@@ -7196,8 +7397,8 @@
     "color": "",
     "frame_size": "",
     "cycle_size": "26T",
-    "original_price": 31000,
-    "discounted_price": 30500,
+    "original_price": 31500,
+    "discounted_price": 31000,
     "featured": false,
     "age_group": "15+ Years",
     "short_description": "Maeve 26T EC is an advanced electric bicycle powered by a high-torque BLDC hub motor and removable lithium battery, designed for long-range commutes across Tirunelveli.",
@@ -7287,8 +7488,8 @@
     }
   },
   {
-    "id": "prod_080",
-    "product_id": "prod_080",
+    "id": "prod_082",
+    "product_id": "prod_082",
     "slug": "hercules-hardstyle-275t-ec-non-sus-dd",
     "legacy_slugs": [],
     "name": "HERCULES HARDSTYLE 27.5T EC Non SUS DD",
@@ -7392,8 +7593,8 @@
     }
   },
   {
-    "id": "prod_081",
-    "product_id": "prod_081",
+    "id": "prod_083",
+    "product_id": "prod_083",
     "slug": "cradiac-atlus-275t-ec-78ah",
     "legacy_slugs": [],
     "name": "CRADIAC  ATLUS  27.5T EC 7.8AH",
@@ -7498,8 +7699,8 @@
     }
   },
   {
-    "id": "prod_082",
-    "product_id": "prod_082",
+    "id": "prod_084",
+    "product_id": "prod_084",
     "slug": "raleigh-navarro-one-29t-ms",
     "legacy_slugs": [],
     "name": "RALEIGH NAVARRO ONE 29T M/S",
@@ -7592,8 +7793,8 @@
     }
   },
   {
-    "id": "prod_083",
-    "product_id": "prod_083",
+    "id": "prod_085",
+    "product_id": "prod_085",
     "slug": "avon-yama-26t-fat-21-gear",
     "legacy_slugs": [],
     "name": "AVON YAMA 26T FAT 21 Gear",
@@ -7687,8 +7888,8 @@
     }
   },
   {
-    "id": "prod_084",
-    "product_id": "prod_084",
+    "id": "prod_086",
+    "product_id": "prod_086",
     "slug": "cultsport-monstro-26t-fat-bike-21-gear",
     "legacy_slugs": [],
     "name": "CULTSPORT Monstro 26T Fat Bike 21 Gear",
@@ -7782,8 +7983,8 @@
     }
   },
   {
-    "id": "prod_085",
-    "product_id": "prod_085",
+    "id": "prod_087",
+    "product_id": "prod_087",
     "slug": "suncross-hurricane-fsdd-26t-ibc-fat",
     "legacy_slugs": [],
     "name": "SUNCROSS HURRICANE FSDD 26T IBC FAT",
@@ -7874,8 +8075,8 @@
     }
   },
   {
-    "id": "prod_086",
-    "product_id": "prod_086",
+    "id": "prod_088",
+    "product_id": "prod_088",
     "slug": "avanti-black-thunder-1-275t-alloy",
     "legacy_slugs": [],
     "name": "AVANTI BLACK THUNDER 1 27.5T ALLOY",
@@ -7963,8 +8164,8 @@
     }
   },
   {
-    "id": "prod_087",
-    "product_id": "prod_087",
+    "id": "prod_089",
+    "product_id": "prod_089",
     "slug": "toronto-fraser-fsdd-29-21-speed",
     "legacy_slugs": [],
     "name": "TORONTO FRASER FSDD 29\" 21 Speed",
@@ -8052,8 +8253,8 @@
     }
   },
   {
-    "id": "prod_088",
-    "product_id": "prod_088",
+    "id": "prod_090",
+    "product_id": "prod_090",
     "slug": "hercules-redeem-26t-fsdd-21-gear",
     "legacy_slugs": [],
     "name": "HERCULES REDEEM 26T FSDD 21 Gear",
@@ -8141,8 +8342,8 @@
     }
   },
   {
-    "id": "prod_089",
-    "product_id": "prod_089",
+    "id": "prod_091",
+    "product_id": "prod_091",
     "slug": "hercules-redeem-27t-dd-21s",
     "legacy_slugs": [],
     "name": "HERCULES REDEEM 27T DD 21S",
@@ -8230,8 +8431,8 @@
     }
   },
   {
-    "id": "prod_090",
-    "product_id": "prod_090",
+    "id": "prod_092",
+    "product_id": "prod_092",
     "slug": "suncross-talus-26t-fsdd-21s-ibc",
     "legacy_slugs": [],
     "name": "SUNCROSS TALUS 26T FSDD 21S IBC",
@@ -8319,21 +8520,21 @@
     }
   },
   {
-    "id": "prod_091",
-    "product_id": "prod_091",
-    "slug": "hercules-redeem-26t-fsdd-21s",
+    "id": "prod_093",
+    "product_id": "prod_093",
+    "slug": "suncross-slanger-21-speed-ibc",
     "legacy_slugs": [],
-    "name": "HERCULES REDEEM 26T FSDD 21S",
-    "brand": "HERCULES",
+    "name": "SUNCROSS SLANGER 21 SPEED IBC",
+    "brand": "SUNCROSS",
     "category_id": "cat_003",
     "images": [
-      "/images/products/prod_083_1_1z5iIAXCBNV6NTFS6QHTXnnqePWD-sueF.jpg"
+      "/images/products/prod_093_1_17Nei7Nr4tp5jQsfwek62-e1k36hL1YT6.jpg"
     ],
     "color": "",
     "frame_size": "",
     "cycle_size": "26T",
-    "original_price": 13500,
-    "discounted_price": 12500,
+    "original_price": 14800,
+    "discounted_price": 13600,
     "featured": true,
     "age_group": "15+ Years",
     "short_description": "High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rear), and a rigid High-Tensile Steel Frame for fast city and trail riding.",
@@ -8370,20 +8571,20 @@
       }
     ],
     "features": [
-      "Ergonomically engineered High-Tensile Carbon Steel Frame for strength, balance, and long service life.",
-      "High-stopping power Dual Mechanical Disc Brakes (Front & Rear) for reliable braking in dry and wet conditions.",
+      "Ergonomically engineered Lightweight Aircraft-Grade Alloy Frame for strength, balance, and long service life.",
+      "High-stopping power Front & Rear Mechanical Power Brakes for reliable braking in dry and wet conditions.",
       "Heavy-duty double-wall rims paired with high-grip, anti-skid rubber tires.",
       "Anatomically designed PU cushioned saddle with quick-release height adjustment.",
       "Precision 21-Speed Gear System (Shimano / Microshift) for seamless shifting on steep hills and flat roads."
     ],
     "seo": {
-      "title": "Hercules Redeem 26T FSDD 21S | Geared Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 26T FSDD 21S at ₹12,500. High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rear…",
-      "canonical": "/product/hercules-redeem-26t-fsdd-21s",
+      "title": "Suncross Slanger 21 Speed IBC | Geared Cycle | KTR Cycle World",
+      "description": "Buy Suncross Slanger 21 Speed IBC at ₹13,600. High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rea…",
+      "canonical": "/product/suncross-slanger-21-speed-ibc",
       "keywords": [
-        "Hercules Redeem 26T FSDD 21S",
-        "Hercules cycle",
-        "Hercules ",
+        "Suncross Slanger 21 Speed IBC",
+        "Suncross cycle",
+        "Suncross ",
         " Tirunelveli",
         "buy cycle Tirunelveli",
         "KTR Cycle World",
@@ -8393,23 +8594,23 @@
       "robots": "index,follow"
     },
     "og": {
-      "title": "Hercules Redeem 26T FSDD 21S | Geared Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 26T FSDD 21S at ₹12,500. High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rear…",
+      "title": "Suncross Slanger 21 Speed IBC | Geared Cycle | KTR Cycle World",
+      "description": "Buy Suncross Slanger 21 Speed IBC at ₹13,600. High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rea…",
       "type": "product",
-      "image": "/images/products/prod_083_1_1z5iIAXCBNV6NTFS6QHTXnnqePWD-sueF.jpg",
-      "url": "/product/hercules-redeem-26t-fsdd-21s",
+      "image": "/images/products/prod_093_1_17Nei7Nr4tp5jQsfwek62-e1k36hL1YT6.jpg",
+      "url": "/product/suncross-slanger-21-speed-ibc",
       "site_name": "KTR Cycle World"
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Hercules Redeem 26T FSDD 21S | Geared Cycle | KTR Cycle World",
-      "description": "Buy Hercules Redeem 26T FSDD 21S at ₹12,500. High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rear…",
-      "image": "/images/products/prod_083_1_1z5iIAXCBNV6NTFS6QHTXnnqePWD-sueF.jpg"
+      "title": "Suncross Slanger 21 Speed IBC | Geared Cycle | KTR Cycle World",
+      "description": "Buy Suncross Slanger 21 Speed IBC at ₹13,600. High-performance geared cycle built with 21-Speed Gear System (Shimano), Dual Mechanical Disc Brakes (Front & Rea…",
+      "image": "/images/products/prod_093_1_17Nei7Nr4tp5jQsfwek62-e1k36hL1YT6.jpg"
     }
   },
   {
-    "id": "prod_092",
-    "product_id": "prod_092",
+    "id": "prod_094",
+    "product_id": "prod_094",
     "slug": "lucifire-dunamisd-d33-fsdd-21s-alloy",
     "legacy_slugs": [],
     "name": "LUCIFIRE DUNAMISD D33 FSDD 21S ALLOY",
@@ -8502,8 +8703,8 @@
     }
   },
   {
-    "id": "prod_093",
-    "product_id": "prod_093",
+    "id": "prod_095",
+    "product_id": "prod_095",
     "slug": "suncross-toscano-21-speed-alloy",
     "legacy_slugs": [],
     "name": "SUNCROSS TOSCANO (21 SPEED) ALLOY",
@@ -8590,8 +8791,8 @@
     }
   },
   {
-    "id": "prod_094",
-    "product_id": "prod_094",
+    "id": "prod_096",
+    "product_id": "prod_096",
     "slug": "raleigh-avalanche-275t",
     "legacy_slugs": [],
     "name": "RALEIGH AVALANCHE 27.5T",
@@ -8678,8 +8879,8 @@
     }
   },
   {
-    "id": "prod_095",
-    "product_id": "prod_095",
+    "id": "prod_097",
+    "product_id": "prod_097",
     "slug": "roadeo-ravager-275t",
     "legacy_slugs": [],
     "name": "Roadeo Ravager 27.5T",
@@ -8766,8 +8967,8 @@
     }
   },
   {
-    "id": "prod_096",
-    "product_id": "prod_096",
+    "id": "prod_098",
+    "product_id": "prod_098",
     "slug": "raleigh-exalt-29t-ss",
     "legacy_slugs": [],
     "name": "RALEIGH EXALT 29T SS",
@@ -8855,8 +9056,8 @@
     }
   },
   {
-    "id": "prod_097",
-    "product_id": "prod_097",
+    "id": "prod_099",
+    "product_id": "prod_099",
     "slug": "raleigh-navarro-one-29t-ddisc",
     "legacy_slugs": [],
     "name": "RALEIGH NAVARRO ONE 29T (D/Disc)",
@@ -8948,8 +9149,8 @@
     }
   },
   {
-    "id": "prod_098",
-    "product_id": "prod_098",
+    "id": "prod_100",
+    "product_id": "prod_100",
     "slug": "raleigh-captus-29t-fsdd-ss",
     "legacy_slugs": [],
     "name": "RALEIGH CAPTUS 29T FSDD SS",
@@ -9037,8 +9238,8 @@
     }
   },
   {
-    "id": "prod_099",
-    "product_id": "prod_099",
+    "id": "prod_101",
+    "product_id": "prod_101",
     "slug": "lucifire-p-pro-12-29t",
     "legacy_slugs": [],
     "name": "LUCIFIRE P Pro 12 29T",
@@ -9126,8 +9327,8 @@
     }
   },
   {
-    "id": "prod_100",
-    "product_id": "prod_100",
+    "id": "prod_102",
+    "product_id": "prod_102",
     "slug": "lucifire-morpheus-29t",
     "legacy_slugs": [],
     "name": "LUCIFIRE Morpheus 29T",
@@ -9216,8 +9417,8 @@
     }
   },
   {
-    "id": "prod_101",
-    "product_id": "prod_101",
+    "id": "prod_103",
+    "product_id": "prod_103",
     "slug": "hercules-griffin-29t",
     "legacy_slugs": [],
     "name": "HERCULES  Griffin 29T",
